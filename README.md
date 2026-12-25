@@ -1,38 +1,42 @@
-# 🧠 Ayush Namballa — AI Engineer Portfolio
+# Ayush Namballa - Developer Portfolio
 
-Welcome to your official personal developer portfolio! This site is designed specifically for **Ayush Namballa**, student and aspiring AI engineer, built with **modern HTML5, CSS3 Glassmorphism, and Vanilla JavaScript**.
+Personal portfolio of **Ayush Namballa**, 2nd Year CSE undergraduate at **NIT Puducherry** and aspiring AI/ML Engineer.
 
----
+Built from scratch with semantic HTML, custom CSS, and vanilla JavaScript. Zero frameworks, zero build step.
 
-## 🚀 Live Local Preview
+## Live Preview
 
-Your local server is running right now at:
-👉 **[http://localhost:8080](http://localhost:8080)**
+Open `index.html` directly in a browser, or run a local static server:
 
-*(Or double-click `index.html` anywhere to open it instantly in your browser!)*
+```bash
+python -m http.server 8080
+```
 
----
+Visit [http://localhost:8080](http://localhost:8080).
 
-## 👤 Profile Details Configured
+## Profile
 
-- **Name**: Ayush Namballa
-- **Role**: Student & Aspiring AI Engineer
-- **Email**: [namballaayus@gmail.com](mailto:namballaayus@gmail.com)
-- **GitHub**: [AYUSH0607-ux](https://github.com/AYUSH0607-ux/AYUSH0607-ux)
-- **Design Style**: Modern Dark Glassmorphism (Vercel / Linear inspired obsidian & neon)
+- **Name:** Ayush Namballa
+- **Education:** B.Tech CSE, 2nd Year, NIT Puducherry
+- **Focus:** Python, PyQt5, Java (OOP), Data Structures & Algorithms, AI/ML Foundations
+- **GitHub:** [AYUSH0607-ux](https://github.com/AYUSH0607-ux)
+- **Email:** [namballaayus@gmail.com](mailto:namballaayus@gmail.com)
 
----
+## Features
 
-## 📁 File Structure
+- **Collapsible Project Sections:** Selected Work, the 14-file Python directory, the DSA topic breakdown chart, and the 112-file DSA table start closed and expand on click.
+- **Python Mini-Projects Explorer:** Browse all 14 files from [AYUSH0607-ux/python-mini-projects](https://github.com/AYUSH0607-ux/python-mini-projects) filtered by GUI, Utilities, and Games, with direct GitHub links.
+- **Searchable DSA Solution Index:** Search and filter all 112 solution files (110 unique LeetCode problems) from [AYUSH0607-ux/dsa-leetcode-solutions](https://github.com/AYUSH0607-ux/dsa-leetcode-solutions).
+- **Live GitHub Sync:** Refreshes repository counts, last-push date, topic chart, and problem rows from the GitHub REST API with a skeleton loading state.
+- **Contact Form & Legal Notices:** FormSubmit contact form, one-click email copy, Privacy Policy, and Terms of Use modals.
+
+## Structure
 
 ```text
 portfolio/
-├── index.html     # Semantic structure, Ayush's bio, AI skills, and meta tags
-├── style.css      # Dark glassmorphic design system, animations & responsive layout
-├── script.js      # Interactive particles, live typing, terminal deck, and modal engine
-└── README.md      # Documentation and deployment steps
+├── index.html       # Semantic page structure and metadata
+├── style.css        # Editorial dark palette, typography, and responsive layout
+├── script.js        # Collapsible panels, project explorer, DSA index, GitHub sync
+├── hero-cyber.jpg   # Hero portrait image
+└── README.md        # Project overview and local run instructions
 ```
-
----
-
-

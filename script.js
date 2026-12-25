@@ -1,1082 +1,1392 @@
 /* ===================================================================
-   MODERN DARK GLASSMORPHISM DEVELOPER PORTFOLIO
-   AYUSH NAMBALLA — Student & Aspiring AI Engineer
+   AYUSH NAMBALLA / PORTFOLIO INTERACTIONS
+   Real GitHub data, interactive project browser, live DSA sync
    =================================================================== */
 
-// ==========================================
-// 1. AYUSH'S PERSONAL CONFIGURATION
-// ==========================================
-const USER_CONFIG = {
-  name: "Ayush Namballa",
-  role: "Student & Aspiring AI Engineer",
-  email: "namballaayus@gmail.com",
-  location: "Worldwide (Remote)",
-  status: "Open for AI Internships & Collaborations",
-  typingPhrases: [
-    "neural networks & machine learning.",
-    "intelligent AI agent workflows.",
-    "data structures & Python algorithms.",
-    "modern full-stack web applications."
-  ],
-  stats: {
-    dedication: 100,
-    coreSkills: 10,
-    curiosity: 24,
-    websitesShipped: 1
+const GITHUB_USER = "AYUSH0607-ux";
+const DSA_REPO = "AYUSH0607-ux/dsa-leetcode-solutions";
+const PY_REPO = "AYUSH0607-ux/python-mini-projects";
+const EMAIL_ADDRESS = "namballaayus@gmail.com";
+
+const PYTHON_PROJECTS = [
+  {
+    name: "Live Weather Desktop App",
+    file: "weather app.py",
+    category: "gui",
+    catLabel: "GUI",
+    stack: "PyQt5, Requests, OpenWeatherMap API",
+    desc: "Fetches live city weather conditions and temperature from the OpenWeatherMap REST API with HTTP error handling inside a PyQt5 window."
   },
-  socials: {
-    github: "https://github.com/AYUSH0607-ux/AYUSH0607-ux",
-    email: "mailto:namballaayus@gmail.com"
+  {
+    name: "Digital Clock",
+    file: "Digital clock.py",
+    category: "gui",
+    catLabel: "GUI",
+    stack: "PyQt5, QTimer, QDate",
+    desc: "Live-updating desktop clock using a 1000ms QTimer with 12-hour formatting and current calendar date."
   },
-  projects: [
-    {
-      title: "CyberGlass Developer Portfolio",
-      category: "First Web Project (Completed)",
-      year: "2026",
-      description: "Ayush's very first personal website! Engineered with Modern Dark Glassmorphism, interactive particle canvas, dynamic CLI terminal, and responsive UI components.",
-      features: [
-        "First complete frontend project built and shipped live",
-        "Interactive constellation particle physics canvas",
-        "Custom built browser terminal with command interpreter & easter eggs",
-        "Linear & Vercel inspired dark glassmorphic design system",
-        "Fully responsive layout across mobile, tablet, and desktop"
-      ],
-      tech: ["HTML5", "CSS3 Glassmorphism", "Vanilla JavaScript", "Canvas API"],
-      liveUrl: "http://localhost:8080",
-      githubUrl: "https://github.com/AYUSH0607-ux/AYUSH0607-ux"
-    },
-    {
-      title: "Python Desktop GUIs, Automation & AI Suite",
-      category: "PyQt5 Desktop & Python Applications",
-      year: "2026",
-      badge: "14+ Shipped Apps",
-      description: "A rich collection of 14+ engineered Python applications spanning modern desktop GUIs with PyQt5 & REST APIs, real-world system automation utilities, and interactive game simulations.",
-      features: [
-        "🖥️ <strong>PyQt5 Desktop GUIs:</strong> Built complete dark-mode desktop applications including Live Weather App with OpenWeatherMap REST API, Cyber Digital Clock with QTimer, and Millisecond Precision Stopwatch.",
-        "⚙️ <strong>Utilities & Automation:</strong> Developed automated QR Code Generator using qrcode imaging, modular Banking System with match-case validation, Dynamic To-Do List manager, and Shopping Cart billing calculator.",
-        "🎮 <strong>Game & Logic Engines:</strong> Engineered Casino Slot Machine with 10x multiplier mechanics, AI Rock-Paper-Scissors with opponent logic, automated Multiple-Choice Quiz Engine, and Binary Intuition Number Guessing Game.",
-        "🔐 <strong>Security & Math Tools:</strong> Implemented high-entropy Cryptographic Password Generator using Python string modules, zero-division safe Calculator, and formatted HH:MM:SS Countdown Timer."
-      ],
-      tech: ["Python 3", "PyQt5 Desktop GUI", "REST APIs", "qrcode", "OOP", "State Machines", "Algorithms"],
-      liveUrl: "https://github.com/AYUSH0607-ux/python-mini-projects",
-      githubUrl: "https://github.com/AYUSH0607-ux/python-mini-projects",
-      catalog: [
-        {
-          category: "🖥️ PyQt5 Desktop GUI Applications",
-          items: [
-            {
-              name: "Live Weather Desktop App",
-              file: "weather app.py",
-              desc: "Real-time meteorological desktop client with OpenWeatherMap REST API, temperature conversion, contextual weather emojis (☀️, 🌧️, ⛈️, ❄️), HTTP error code guardrails, and dark card UI.",
-              tech: ["PyQt5", "Requests API", "OpenWeather", "QGraphicsEffects"]
-            },
-            {
-              name: "Cyber Digital Clock",
-              file: "Digital clock.py",
-              desc: "Futuristic dark-mode desktop clock widget with real-time QTimer (1000ms), 12-hour AM/PM formats, localized calendar date, and pulsing live status beacon.",
-              tech: ["PyQt5", "QTimer", "QDate", "Neon Typography"]
-            },
-            {
-              name: "Millisecond Precision Stopwatch",
-              file: "stop watch.py",
-              desc: "High-accuracy desktop stopwatch with 10ms timer resolution displaying hh:mm:ss.centiseconds, responsive Start/Stop/Reset controls, and animated button states.",
-              tech: ["PyQt5", "Event Handlers", "Time Calculations"]
-            }
-          ]
-        },
-        {
-          category: "⚙️ System Automation, Utilities & Media",
-          items: [
-            {
-              name: "Automated QR Code Generator",
-              file: "Qr code Generator.py",
-              desc: "Encodes arbitrary URLs or textual inputs into high-resolution PNG QR matrices saved to local storage for instant mobile scanning.",
-              tech: ["qrcode", "PIL / Pillow", "File I/O"]
-            },
-            {
-              name: "Modular Banking Transaction System",
-              file: "Banking Program.py",
-              desc: "State-managed personal banking simulator with match-case branching, deposit handling, balance inquiries, and overdraft protection.",
-              tech: ["Python 3.10+ match-case", "Validation", "State Control"]
-            },
-            {
-              name: "Dynamic Task & To-Do Manager",
-              file: "To Do List.py",
-              desc: "Interactive CLI task manager with 1-based indexed deletion, boundary safety checks, dynamic list rendering, and empty-state handling.",
-              tech: ["List Data Structures", "enumerate()", "CRUD"]
-            },
-            {
-              name: "Smart Grocery Shopping Cart",
-              file: "Shopping Cart.py",
-              desc: "Multi-item grocery tallying engine using dictionary price mapping, quantity unit multipliers, and cumulative receipt computation.",
-              tech: ["Dictionary Hashing", "Iterative Loops", "Arithmetic"]
-            },
-            {
-              name: "Cryptographic Password Generator",
-              file: "Password Generator.py",
-              desc: "Customizable password synthesizer combining ASCII uppercase, lowercase, numbers, and punctuation for high-entropy credential security.",
-              tech: ["string module", "random.choice()", "Security"]
-            }
-          ]
-        },
-        {
-          category: "🎮 Interactive Game Engines & Algorithmic Logic",
-          items: [
-            {
-              name: "Casino Emoji Slot Machine",
-              file: "Slot Machine.py",
-              desc: "Interactive wagering simulation featuring randomized emoji reels (☠️, 🦅, 🐬, ❤️), bankroll management, and 10x reward multipliers on triplets.",
-              tech: ["random.choice()", "Betting Mathematics", "Game Loops"]
-            },
-            {
-              name: "AI Rock-Paper-Scissors Engine",
-              file: "Rock Paper Scissors.py",
-              desc: "Decision duel against computer AI choice with case-insensitive input handling, complete win/loss/tie logic, and replay state controller.",
-              tech: ["Game State", "Decision Trees", "Input Normalization"]
-            },
-            {
-              name: "Interactive Quiz Assessment Engine",
-              file: "quiz.py",
-              desc: "Multiple-choice science & astronomy assessment engine with instant answer validation, score accumulation, and percentage grading.",
-              tech: ["Array Indexing", "Score Calculation", "CLI Output"]
-            },
-            {
-              name: "Binary Intuition Number Guessing Game",
-              file: "Number Guessing.py",
-              desc: "Range-based 1-1000 guessing game providing dynamic higher/lower directional hints and tracking total attempt counts.",
-              tech: ["random.randint", "Binary Range Intuition"]
-            },
-            {
-              name: "Formatted Countdown Timer",
-              file: "Timer.py",
-              desc: "Precision console countdown converting raw seconds into formatted HH:MM:SS zero-padded timestamps using modulo arithmetic.",
-              tech: ["time.sleep()", "Modulo Division", "Formatting"]
-            },
-            {
-              name: "Zero-Division Safe Calculator",
-              file: "Calculator.py",
-              desc: "Arithmetic processor supporting addition, subtraction, multiplication, and division with floating-point formatting and divisor guardrails.",
-              tech: ["Arithmetic", "Exception Guardrails", "Float Formatting"]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      title: "DSA & LeetCode Solutions",
-      category: "Data Structures & Algorithms (Active)",
-      year: "2026",
-      description: "My dedicated repository containing solutions to LeetCode and Data Structures & Algorithms challenges. Focused on algorithmic intuition, optimal Big-O complexity, and daily practice.",
-      features: [
-        "Hands-on practice solving LeetCode and algorithmic challenges",
-        "Mastering Arrays, Strings, HashMaps, Trees, Graphs, and Dynamic Programming",
-        "Focus on optimal time and space complexity (Big-O analysis)",
-        "Clean, readable, well-commented code solutions in GitHub"
-      ],
-      tech: ["LeetCode", "Data Structures", "Algorithms", "Python / C++"],
-      liveUrl: "https://github.com/AYUSH0607-ux/dsa-leetcode-solutions",
-      githubUrl: "https://github.com/AYUSH0607-ux/dsa-leetcode-solutions"
-    }
-  ]
+  {
+    name: "Stopwatch",
+    file: "stop watch.py",
+    category: "gui",
+    catLabel: "GUI",
+    stack: "PyQt5, QTimer",
+    desc: "Real-time desktop stopwatch with 10ms timer resolution and Start, Stop, and Reset controls."
+  },
+  {
+    name: "QR Code Generator",
+    file: "Qr code Generator.py",
+    category: "util",
+    catLabel: "Utility",
+    stack: "Python, qrcode, Pillow",
+    desc: "Encodes text or URLs into scannable PNG QR codes saved directly to local storage."
+  },
+  {
+    name: "Banking Program",
+    file: "Banking Program.py",
+    category: "util",
+    catLabel: "Utility",
+    stack: "Python 3.10+ match-case",
+    desc: "Console banking simulator supporting deposits, withdrawals, balance checks, and overdraft validation."
+  },
+  {
+    name: "To Do List",
+    file: "To Do List.py",
+    category: "util",
+    catLabel: "Utility",
+    stack: "Python, Lists, CRUD",
+    desc: "Interactive CLI task manager to add, inspect, complete, and remove tasks with boundary checks."
+  },
+  {
+    name: "Shopping Cart",
+    file: "Shopping Cart.py",
+    category: "util",
+    catLabel: "Utility",
+    stack: "Python, Dictionaries",
+    desc: "Calculates multi-item cart totals using dictionary lookups, quantity multipliers, and itemized output."
+  },
+  {
+    name: "Password Generator",
+    file: "Password Generator.py",
+    category: "util",
+    catLabel: "Utility",
+    stack: "Python, string, random",
+    desc: "Generates random passwords combining uppercase, lowercase, digits, and punctuation characters."
+  },
+  {
+    name: "Slot Machine",
+    file: "Slot Machine.py",
+    category: "game",
+    catLabel: "Game",
+    stack: "Python, random, Loops",
+    desc: "Console slot machine simulation with balance tracking, bet validation, and payout multipliers."
+  },
+  {
+    name: "Rock Paper Scissors",
+    file: "Rock Paper Scissors.py",
+    category: "game",
+    catLabel: "Game",
+    stack: "Python, Conditionals",
+    desc: "Classic game against randomized computer choices with normalized input handling and replay loop."
+  },
+  {
+    name: "Quiz App",
+    file: "quiz.py",
+    category: "game",
+    catLabel: "Game",
+    stack: "Python, Lists, Scoring",
+    desc: "Interactive multiple-choice quiz with immediate answer checks, score accumulation, and percentage results."
+  },
+  {
+    name: "Number Guessing Game",
+    file: "Number Guessing.py",
+    category: "game",
+    catLabel: "Game",
+    stack: "Python, random.randint",
+    desc: "Random number guessing game with input validation, higher/lower feedback, and attempt counting."
+  },
+  {
+    name: "Countdown Timer",
+    file: "Timer.py",
+    category: "game",
+    catLabel: "Game",
+    stack: "Python, time.sleep",
+    desc: "Console countdown timer formatting remaining seconds as zero-padded HH:MM:SS timestamps."
+  },
+  {
+    name: "Calculator",
+    file: "Calculator.py",
+    category: "game",
+    catLabel: "Game",
+    stack: "Python, Arithmetic",
+    desc: "Basic arithmetic calculator handling addition, subtraction, multiplication, and division with zero-division checks."
+  }
+];
+
+let dsaProblems = [
+  {
+    "num": 1,
+    "title": "Two Sum",
+    "topic": "array",
+    "path": "array/1.Two Sum"
+  },
+  {
+    "num": 3,
+    "title": "Longest Substring Without Repeating Characters",
+    "topic": "String",
+    "path": "String/3. Longest Substring Without Repeating Characters"
+  },
+  {
+    "num": 4,
+    "title": "Median of Two Sorted Arrays",
+    "topic": "array",
+    "path": "array/4.Median of Two Sorted Arrays"
+  },
+  {
+    "num": 5,
+    "title": "Longest Palindromic Substring",
+    "topic": "String",
+    "path": "String/5. Longest Palindromic Substring"
+  },
+  {
+    "num": 6,
+    "title": "Zigzag Conversion",
+    "topic": "String",
+    "path": "String/6. Zigzag Conversion"
+  },
+  {
+    "num": 8,
+    "title": "String to Integer (atoi)",
+    "topic": "String",
+    "path": "String/8. String to Integer (atoi)"
+  },
+  {
+    "num": 11,
+    "title": "Container With Most Water",
+    "topic": "array",
+    "path": "array/11.Container With Most Water"
+  },
+  {
+    "num": 12,
+    "title": "Integer to Roman",
+    "topic": "String",
+    "path": "String/12. Integer to Roman"
+  },
+  {
+    "num": 14,
+    "title": "Longest Common Prefix",
+    "topic": "String",
+    "path": "String/14. Longest Common Prefix"
+  },
+  {
+    "num": 14,
+    "title": "Longest Common Prefix",
+    "topic": "array",
+    "path": "array/14.Longest Common Prefix"
+  },
+  {
+    "num": 15,
+    "title": "3Sum",
+    "topic": "array",
+    "path": "array/15.3Sum"
+  },
+  {
+    "num": 16,
+    "title": "3Sum Closest",
+    "topic": "array",
+    "path": "array/16.3Sum Closest"
+  },
+  {
+    "num": 18,
+    "title": "4Sum",
+    "topic": "array",
+    "path": "array/18.4Sum"
+  },
+  {
+    "num": 19,
+    "title": "Remove Nth Node From End of List",
+    "topic": "Linked List",
+    "path": "Linked List/19. Remove Nth Node From End of List"
+  },
+  {
+    "num": 20,
+    "title": "Valid Parentheses",
+    "topic": "String",
+    "path": "String/20. Valid Parentheses"
+  },
+  {
+    "num": 22,
+    "title": "Generate Parentheses",
+    "topic": "String",
+    "path": "String/22. Generate Parentheses"
+  },
+  {
+    "num": 26,
+    "title": "Remove Duplicates from Sorted Array",
+    "topic": "array",
+    "path": "array/26.Remove Duplicates from Sorted Array"
+  },
+  {
+    "num": 27,
+    "title": "Remove Element",
+    "topic": "array",
+    "path": "array/27.Remove Element"
+  },
+  {
+    "num": 28,
+    "title": "Find the Index of the First Occurrence in a String",
+    "topic": "String",
+    "path": "String/28. Find the Index of the First Occurrence in a String"
+  },
+  {
+    "num": 31,
+    "title": "Next Permutation",
+    "topic": "array",
+    "path": "array/31.Next Permutation"
+  },
+  {
+    "num": 33,
+    "title": "Search in Rotated Sorted Array",
+    "topic": "array",
+    "path": "array/33. Search in Rotated Sorted Array"
+  },
+  {
+    "num": 34,
+    "title": "find-first-and-last-position-of-element-in-sorted-array",
+    "topic": "array",
+    "path": "array/34.find-first-and-last-position-of-element-in-sorted-array"
+  },
+  {
+    "num": 35,
+    "title": "Search Insert Position",
+    "topic": "array",
+    "path": "array/35. Search Insert Position"
+  },
+  {
+    "num": 36,
+    "title": "Valid Sudoku",
+    "topic": "array",
+    "path": "array/36. Valid Sudoku"
+  },
+  {
+    "num": 41,
+    "title": "First Missing Positive",
+    "topic": "array",
+    "path": "array/41.First Missing Positive"
+  },
+  {
+    "num": 48,
+    "title": "Rotate Image",
+    "topic": "array",
+    "path": "array/48.Rotate Image"
+  },
+  {
+    "num": 49,
+    "title": "Group Anagrams",
+    "topic": "String",
+    "path": "String/49. Group Anagrams"
+  },
+  {
+    "num": 56,
+    "title": "Merge Intervals",
+    "topic": "array",
+    "path": "array/56.Merge Intervals"
+  },
+  {
+    "num": 57,
+    "title": "Insert Interval",
+    "topic": "array",
+    "path": "array/57.Insert Interval"
+  },
+  {
+    "num": 58,
+    "title": "Length of Last Word",
+    "topic": "String",
+    "path": "String/58. Length of Last Word"
+  },
+  {
+    "num": 71,
+    "title": "Simplify Path",
+    "topic": "String",
+    "path": "String/71. Simplify Path"
+  },
+  {
+    "num": 74,
+    "title": "Search a 2D Matrix",
+    "topic": "array",
+    "path": "array/74. Search a 2D Matrix"
+  },
+  {
+    "num": 75,
+    "title": "Sort Colors",
+    "topic": "array",
+    "path": "array/75. Sort Colors"
+  },
+  {
+    "num": 76,
+    "title": "Minimum Window Substring",
+    "topic": "String",
+    "path": "String/76. Minimum Window Substring"
+  },
+  {
+    "num": 80,
+    "title": "Remove Duplicates From Sorted Array ii",
+    "topic": "array",
+    "path": "array/80.Remove Duplicates From Sorted Array ii"
+  },
+  {
+    "num": 81,
+    "title": "Search in Rotated Sorted Array II",
+    "topic": "array",
+    "path": "array/81. Search in Rotated Sorted Array II"
+  },
+  {
+    "num": 88,
+    "title": "Merge Sorted Array",
+    "topic": "array",
+    "path": "array/88.Merge Sorted Array"
+  },
+  {
+    "num": 118,
+    "title": "Pascals Triangle",
+    "topic": "array",
+    "path": "array/118.Pascals Triangle"
+  },
+  {
+    "num": 119,
+    "title": "Pascal's Triangle II",
+    "topic": "array",
+    "path": "array/119. Pascal's Triangle II"
+  },
+  {
+    "num": 120,
+    "title": "Triangle",
+    "topic": "array",
+    "path": "array/120. Triangle"
+  },
+  {
+    "num": 121,
+    "title": "Best Time To Buy And Sell Stock",
+    "topic": "array",
+    "path": "array/121.Best Time To Buy And Sell Stock"
+  },
+  {
+    "num": 122,
+    "title": "Best Time To Buy And Sell Stock II",
+    "topic": "array",
+    "path": "array/122.Best Time To Buy And Sell Stock II"
+  },
+  {
+    "num": 125,
+    "title": "Valid Palindrome",
+    "topic": "String",
+    "path": "String/125. Valid Palindrome"
+  },
+  {
+    "num": 136,
+    "title": "Single Number",
+    "topic": "array",
+    "path": "array/136.Single Number"
+  },
+  {
+    "num": 137,
+    "title": "Single Number ii",
+    "topic": "array",
+    "path": "array/137.Single Number ii"
+  },
+  {
+    "num": 141,
+    "title": "Linked List Cycle",
+    "topic": "Linked List",
+    "path": "Linked List/141. Linked List Cycle"
+  },
+  {
+    "num": 142,
+    "title": "Linked List Cycle II",
+    "topic": "Linked List",
+    "path": "Linked List/142. Linked List Cycle II"
+  },
+  {
+    "num": 202,
+    "title": "Happy Number",
+    "topic": "Hashing",
+    "path": "Hashing/202. Happy Number"
+  },
+  {
+    "num": 205,
+    "title": "Isomorphic Strings",
+    "topic": "String",
+    "path": "String/205. Isomorphic Strings"
+  },
+  {
+    "num": 209,
+    "title": "Minimum Size Subarray Sum",
+    "topic": "array",
+    "path": "array/209. Minimum Size Subarray Sum"
+  },
+  {
+    "num": 234,
+    "title": "Palindrome Linked List",
+    "topic": "Linked List",
+    "path": "Linked List/234. Palindrome Linked List"
+  },
+  {
+    "num": 238,
+    "title": "Product of Array Except Self",
+    "topic": "array",
+    "path": "array/238. Product of Array Except Self"
+  },
+  {
+    "num": 242,
+    "title": "Valid Anagram",
+    "topic": "String",
+    "path": "String/242. Valid Anagram"
+  },
+  {
+    "num": 287,
+    "title": "Find the Duplicate Number",
+    "topic": "array",
+    "path": "array/287. Find the Duplicate Number"
+  },
+  {
+    "num": 290,
+    "title": "Word Pattern",
+    "topic": "String",
+    "path": "String/290. Word Pattern"
+  },
+  {
+    "num": 303,
+    "title": "Range Sum Query - Immutable",
+    "topic": "array",
+    "path": "array/303. Range Sum Query - Immutable"
+  },
+  {
+    "num": 344,
+    "title": "Reverse String",
+    "topic": "String",
+    "path": "String/344. Reverse String"
+  },
+  {
+    "num": 345,
+    "title": "Reverse Vowels of a String",
+    "topic": "String",
+    "path": "String/345. Reverse Vowels of a String"
+  },
+  {
+    "num": 383,
+    "title": "Ransom Note",
+    "topic": "String",
+    "path": "String/383. Ransom Note"
+  },
+  {
+    "num": 387,
+    "title": "First Unique Character in a String",
+    "topic": "String",
+    "path": "String/387. First Unique Character in a String"
+  },
+  {
+    "num": 392,
+    "title": "Is Subsequence",
+    "topic": "String",
+    "path": "String/392. Is Subsequence"
+  },
+  {
+    "num": 415,
+    "title": "Add Strings",
+    "topic": "String",
+    "path": "String/415. Add Strings"
+  },
+  {
+    "num": 424,
+    "title": "Longest Repeating Character Replacement",
+    "topic": "String",
+    "path": "String/424. Longest Repeating Character Replacement"
+  },
+  {
+    "num": 438,
+    "title": "Find All Anagrams in a String",
+    "topic": "String",
+    "path": "String/438. Find All Anagrams in a String"
+  },
+  {
+    "num": 459,
+    "title": "Repeated Substring Pattern",
+    "topic": "String",
+    "path": "String/459. Repeated Substring Pattern"
+  },
+  {
+    "num": 520,
+    "title": "Detect Capital",
+    "topic": "String",
+    "path": "String/520. Detect Capital"
+  },
+  {
+    "num": 523,
+    "title": "Continuous Subarray Sum",
+    "topic": "array",
+    "path": "array/523. Continuous Subarray Sum"
+  },
+  {
+    "num": 525,
+    "title": "Contiguous Array",
+    "topic": "array",
+    "path": "array/525. Contiguous Array"
+  },
+  {
+    "num": 541,
+    "title": "Reverse String II",
+    "topic": "String",
+    "path": "String/541. Reverse String II"
+  },
+  {
+    "num": 557,
+    "title": "Reverse Words in a String III",
+    "topic": "String",
+    "path": "String/557. Reverse Words in a String III"
+  },
+  {
+    "num": 560,
+    "title": "Subarray Sum Equals K",
+    "topic": "array",
+    "path": "array/560. Subarray Sum Equals K"
+  },
+  {
+    "num": 567,
+    "title": "Permutation in String",
+    "topic": "String",
+    "path": "String/567. Permutation in String"
+  },
+  {
+    "num": 643,
+    "title": "Maximum Average Subarray I",
+    "topic": "array",
+    "path": "array/643. Maximum Average Subarray I"
+  },
+  {
+    "num": 657,
+    "title": "Robot Return to Origin",
+    "topic": "String",
+    "path": "String/657. Robot Return to Origin"
+  },
+  {
+    "num": 709,
+    "title": "To Lower Case",
+    "topic": "String",
+    "path": "String/709. To Lower Case"
+  },
+  {
+    "num": 724,
+    "title": "Find Pivot Index",
+    "topic": "array",
+    "path": "array/724. Find Pivot Index"
+  },
+  {
+    "num": 771,
+    "title": "Jewels and Stones",
+    "topic": "String",
+    "path": "String/771. Jewels and Stones"
+  },
+  {
+    "num": 796,
+    "title": "Rotate String",
+    "topic": "String",
+    "path": "String/796. Rotate String"
+  },
+  {
+    "num": 844,
+    "title": "Backspace String Compare",
+    "topic": "String",
+    "path": "String/844. Backspace String Compare"
+  },
+  {
+    "num": 876,
+    "title": "Middle of the Linked List",
+    "topic": "Linked List",
+    "path": "Linked List/876. Middle of the Linked List"
+  },
+  {
+    "num": 881,
+    "title": "Boats to Save People",
+    "topic": "array",
+    "path": "array/881. Boats to Save People"
+  },
+  {
+    "num": 904,
+    "title": "Fruit Into Baskets",
+    "topic": "array",
+    "path": "array/904. Fruit Into Baskets"
+  },
+  {
+    "num": 930,
+    "title": "Binary Subarrays With Sum",
+    "topic": "array",
+    "path": "array/930. Binary Subarrays With Sum"
+  },
+  {
+    "num": 974,
+    "title": "Subarray Sums Divisible by K",
+    "topic": "array",
+    "path": "array/974. Subarray Sums Divisible by K"
+  },
+  {
+    "num": 984,
+    "title": "String Without AAA or BBB",
+    "topic": "String",
+    "path": "String/984. String Without AAA or BBB"
+  },
+  {
+    "num": 984,
+    "title": "String Without AAA or BBB",
+    "topic": "array",
+    "path": "array/984. String Without AAA or BBB"
+  },
+  {
+    "num": 1004,
+    "title": "Max Consecutive Ones III",
+    "topic": "array",
+    "path": "array/1004. Max Consecutive Ones III"
+  },
+  {
+    "num": 1071,
+    "title": "Greatest Common Divisor of Strings",
+    "topic": "String",
+    "path": "String/1071. Greatest Common Divisor of Strings"
+  },
+  {
+    "num": 1208,
+    "title": "Get Equal Substrings Within Budget",
+    "topic": "String",
+    "path": "String/1208. Get Equal Substrings Within Budget"
+  },
+  {
+    "num": 1314,
+    "title": "Matrix Block Sum",
+    "topic": "array",
+    "path": "array/1314. Matrix Block Sum"
+  },
+  {
+    "num": 1343,
+    "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
+    "topic": "array",
+    "path": "array/1343. Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold"
+  },
+  {
+    "num": 1413,
+    "title": "Minimum Value to Get Positive Step by Step Sum",
+    "topic": "array",
+    "path": "array/1413. Minimum Value to Get Positive Step by Step Sum"
+  },
+  {
+    "num": 1456,
+    "title": "Maximum Number of Vowels in a Substring of Given Length",
+    "topic": "String",
+    "path": "String/1456. Maximum Number of Vowels in a Substring of Given Length"
+  },
+  {
+    "num": 1480,
+    "title": "Running Sum of 1d Array",
+    "topic": "array",
+    "path": "array/1480. Running Sum of 1d Array"
+  },
+  {
+    "num": 1493,
+    "title": "Longest Subarray of 1's After Deleting One Element",
+    "topic": "array",
+    "path": "array/1493. Longest Subarray of 1's After Deleting One Element"
+  },
+  {
+    "num": 1524,
+    "title": "Number of Sub-arrays With Odd Sum",
+    "topic": "array",
+    "path": "array/1524. Number of Sub-arrays With Odd Sum"
+  },
+  {
+    "num": 1588,
+    "title": "Sum of All Odd Length Subarrays",
+    "topic": "array",
+    "path": "array/1588. Sum of All Odd Length Subarrays"
+  },
+  {
+    "num": 1590,
+    "title": "Make Sum Divisible by P",
+    "topic": "array",
+    "path": "array/1590. Make Sum Divisible by P"
+  },
+  {
+    "num": 1662,
+    "title": "Check If Two String Arrays are Equivalent",
+    "topic": "String",
+    "path": "String/1662. Check If Two String Arrays are Equivalent"
+  },
+  {
+    "num": 1664,
+    "title": "Ways to Make a Fair Array",
+    "topic": "array",
+    "path": "array/1664. Ways to Make a Fair Array"
+  },
+  {
+    "num": 1685,
+    "title": "Sum of Absolute Differences in a Sorted Array",
+    "topic": "array",
+    "path": "array/1685. Sum of Absolute Differences in a Sorted Array"
+  },
+  {
+    "num": 1695,
+    "title": "Maximum Erasure Value",
+    "topic": "array",
+    "path": "array/1695. Maximum Erasure Value"
+  },
+  {
+    "num": 1732,
+    "title": "Find the Highest Altitude",
+    "topic": "array",
+    "path": "array/1732. Find the Highest Altitude"
+  },
+  {
+    "num": 1738,
+    "title": "Find Kth Largest XOR Coordinate Value",
+    "topic": "array",
+    "path": "array/1738. Find Kth Largest XOR Coordinate Value"
+  },
+  {
+    "num": 1876,
+    "title": "Substrings of Size Three with Distinct Characters",
+    "topic": "String",
+    "path": "String/1876. Substrings of Size Three with Distinct Characters"
+  },
+  {
+    "num": 1984,
+    "title": "Minimum Difference Between Highest and Lowest of K Scores",
+    "topic": "array",
+    "path": "array/1984. Minimum Difference Between Highest and Lowest of K Scores"
+  },
+  {
+    "num": 1991,
+    "title": "Find the Middle Index in Array",
+    "topic": "array",
+    "path": "array/1991. Find the Middle Index in Array"
+  },
+  {
+    "num": 2161,
+    "title": "Partition Array According to Given Pivot",
+    "topic": "array",
+    "path": "array/2161. Partition Array According to Given Pivot"
+  },
+  {
+    "num": 2270,
+    "title": "Number of Ways to Split Array",
+    "topic": "array",
+    "path": "array/2270. Number of Ways to Split Array"
+  },
+  {
+    "num": 2461,
+    "title": "Maximum Sum of Distinct Subarrays With Length K",
+    "topic": "array",
+    "path": "array/2461. Maximum Sum of Distinct Subarrays With Length K"
+  },
+  {
+    "num": 2485,
+    "title": "Find the Pivot Integer",
+    "topic": "Math",
+    "path": "Math/2485. Find the Pivot Integer"
+  },
+  {
+    "num": 2574,
+    "title": "Left and Right Sum Differences",
+    "topic": "array",
+    "path": "array/2574. Left and Right Sum Differences"
+  }
+];
+
+const TOPIC_ORDER = ["array", "String", "Linked List", "Hashing", "Math"];
+const TOPIC_LABELS = {
+  "array": "Array",
+  "String": "String",
+  "Linked List": "Linked List",
+  "Hashing": "Hashing",
+  "Math": "Math"
 };
 
-// ==========================================
-// 2. DOM INITIALIZATION
-// ==========================================
+let currentPyCat = "all";
+let selectedPyFile = PYTHON_PROJECTS[0].file;
+let currentDsaTopic = "all";
+let currentDsaQuery = "";
+let showAllDsa = false;
+
+const LEGAL_CONTENT = {
+  privacy: {
+    title: "Privacy Policy",
+    html: `
+      <p>Effective date: December 25, 2026.</p>
+      <h3>Information collected</h3>
+      <p>This static portfolio site does not use tracking cookies, analytics scripts, or user accounts. Information you enter into the contact form (name, email, and message) is sent directly to ${EMAIL_ADDRESS} through FormSubmit solely so I can reply to your inquiry.</p>
+      <h3>Third-party requests</h3>
+      <p>Your browser loads web fonts from Google Fonts and, when you click Sync from GitHub, requests public repository metadata from the GitHub REST API (api.github.com).</p>
+      <h3>Contact</h3>
+      <p>For questions about any message you submitted, email <a href="mailto:${EMAIL_ADDRESS}" class="text-link">${EMAIL_ADDRESS}</a>.</p>
+    `
+  },
+  terms: {
+    title: "Terms of Use",
+    html: `
+      <p>Effective date: December 25, 2026.</p>
+      <h3>Content and code</h3>
+      <p>All portfolio text, layout, and custom code belong to Ayush Namballa unless otherwise stated. Public project repositories linked from this site are governed by their respective GitHub repository contents.</p>
+      <h3>Accuracy</h3>
+      <p>Project counts and repository metadata are kept accurate to the public GitHub profile (${GITHUB_USER}) and may be refreshed live from the GitHub API.</p>
+      <h3>No warranty</h3>
+      <p>This website is provided as is for informational and portfolio purposes without warranties of any kind.</p>
+    `
+  }
+};
+
 document.addEventListener("DOMContentLoaded", () => {
+  initCurrentYear();
   initLiveClock();
-  initParticleCanvas();
-  initTypingEffect();
-  initStatsCounters();
-  initSkillsFilter();
-  initInteractiveTerminal();
-  initContactForm();
-  initClipboardCopy();
-  initNavbarScroll();
   initMobileMenu();
-  updateCurrentYear();
+  initScrollSpy();
+  initCollapsiblePanels();
+  initPythonExplorer();
+  renderTopicChart();
+  initDsaIndex();
+  initCopyEmail();
+  initContactForm();
+  initLegalModal();
+  initGithubSyncButton();
 });
 
-// Update Copyright Year
-function updateCurrentYear() {
-  const yearEl = document.getElementById("currentYear");
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
+function initCurrentYear() {
+  const el = document.getElementById("currentYear");
+  if (el) el.textContent = String(new Date().getFullYear());
 }
 
-// ==========================================
-// 3. LIVE HUD CLOCK
-// ==========================================
 function initLiveClock() {
-  const clockEl = document.getElementById("liveClock");
-  if (!clockEl) return;
+  const el = document.getElementById("liveClock");
+  if (!el) return;
 
   function tick() {
-    const now = new Date();
-    const hours = String(now.getHours()).padStart(2, "0");
-    const minutes = String(now.getMinutes()).padStart(2, "0");
-    const seconds = String(now.getSeconds()).padStart(2, "0");
-    clockEl.textContent = `${hours}:${minutes}:${seconds} LOCAL`;
+    try {
+      const formatted = new Intl.DateTimeFormat("en-IN", {
+        timeZone: "Asia/Kolkata",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      }).format(new Date());
+      el.textContent = `${formatted} IST`;
+    } catch {
+      const d = new Date();
+      el.textContent = d.toTimeString().slice(0, 8);
+    }
   }
+
   tick();
   setInterval(tick, 1000);
 }
 
-// ==========================================
-// 4. SPEED-SYNCHRONIZED STATIONARY BALLS CANVAS
-// ==========================================
-function initParticleCanvas() {
-  const canvas = document.getElementById("particleCanvas");
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-
-  let width = (canvas.width = window.innerWidth);
-  let height = (canvas.height = window.innerHeight);
-
-  // Real-time cursor tracker with speed detection and smoothing
-  const mouse = {
-    x: null,
-    y: null,
-    targetX: null,
-    targetY: null,
-    speed: 0,
-    lastTime: performance.now(),
-    radius: 150
-  };
-
-  let mouseSpeedTimeout;
-
-  window.addEventListener("mousemove", (e) => {
-    const now = performance.now();
-    const dt = Math.max(1, now - mouse.lastTime);
-    mouse.targetX = e.clientX;
-    mouse.targetY = e.clientY;
-
-    if (mouse.x === null || mouse.y === null) {
-      mouse.x = e.clientX;
-      mouse.y = e.clientY;
-      mouse.speed = 0;
-    } else {
-      const dx = e.clientX - mouse.x;
-      const dy = e.clientY - mouse.y;
-      const instSpeed = Math.sqrt(dx * dx + dy * dy) / (dt / 16.67);
-      // Smooth filter for cursor speed
-      mouse.speed = mouse.speed * 0.5 + Math.min(instSpeed, 18) * 0.5;
-    }
-
-    mouse.lastTime = now;
-
-    clearTimeout(mouseSpeedTimeout);
-    mouseSpeedTimeout = setTimeout(() => {
-      mouse.speed = 0;
-    }, 60);
-  });
-
-  window.addEventListener("mouseout", () => {
-    mouse.targetX = null;
-    mouse.targetY = null;
-    mouse.speed = 0;
-  });
-
-  // Clean, minimal ambient starfield (calm, non-distracting)
-  const particleCount = Math.min(Math.floor((width * height) / 22000), 55);
-  const particles = [];
-
-  class MinimalDot {
-    constructor() {
-      this.x = Math.random() * width;
-      this.y = Math.random() * height;
-      this.vx = (Math.random() - 0.5) * 0.2;
-      this.vy = (Math.random() - 0.5) * 0.2;
-      this.size = Math.random() * 1.2 + 0.8; // subtle tiny dots (0.8px - 2.0px)
-      this.alpha = Math.random() * 0.25 + 0.15; // gentle, non-intrusive opacity
-    }
-
-    update() {
-      this.x += this.vx;
-      this.y += this.vy;
-
-      // Wrap around screen
-      if (this.x < -10) this.x = width + 10;
-      else if (this.x > width + 10) this.x = -10;
-      if (this.y < -10) this.y = height + 10;
-      else if (this.y > height + 10) this.y = -10;
-
-      // Subtle, calm cursor deflection
-      if (mouse.x !== null && mouse.y !== null) {
-        const dx = this.x - mouse.x;
-        const dy = this.y - mouse.y;
-        const dist = Math.sqrt(dx * dx + dy * dy);
-
-        if (dist < 100 && dist > 0.01) {
-          const force = (1 - dist / 100) * 1.2;
-          this.x += (dx / dist) * force;
-          this.y += (dy / dist) * force;
-        }
-      }
-    }
-
-    draw() {
-      ctx.beginPath();
-      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(148, 163, 184, ${this.alpha})`;
-      ctx.fill();
-    }
-  }
-
-  // Populate subtle micro-dots across the canvas
-  for (let i = 0; i < particleCount; i++) {
-    particles.push(new MinimalDot());
-  }
-
-  window.addEventListener("resize", () => {
-    width = canvas.width = window.innerWidth;
-    height = canvas.height = window.innerHeight;
-  });
-
-  function animate() {
-    ctx.clearRect(0, 0, width, height);
-
-    // Smoothly interpolate cursor follower to eliminate discrete mouse-event jumps
-    if (mouse.targetX !== null && mouse.targetY !== null) {
-      if (mouse.x === null) {
-        mouse.x = mouse.targetX;
-        mouse.y = mouse.targetY;
-      } else {
-        mouse.x += (mouse.targetX - mouse.x) * 0.25;
-        mouse.y += (mouse.targetY - mouse.y) * 0.25;
-      }
-    } else {
-      mouse.x = null;
-      mouse.y = null;
-      mouse.speed = 0;
-    }
-
-    // Decay speed smoothly when idle
-    mouse.speed *= 0.94;
-    if (mouse.speed < 0.05) mouse.speed = 0;
-
-    // NOTE: Connecting lines are completely removed for a clean, pure starlit look!
-
-    // Update and draw all floating balls
-    particles.forEach((p) => {
-      p.update();
-      p.draw();
-    });
-
-    requestAnimationFrame(animate);
-  }
-
-  animate();
-}
-
-// ==========================================
-// 5. HERO TYPING EFFECT
-// ==========================================
-function initTypingEffect() {
-  const typedEl = document.getElementById("typedElement");
-  if (!typedEl) return;
-
-  const phrases = USER_CONFIG.typingPhrases;
-  let phraseIndex = 0;
-  let charIndex = 0;
-  let isDeleting = false;
-  let typingSpeed = 70;
-
-  function type() {
-    const currentPhrase = phrases[phraseIndex];
-
-    if (isDeleting) {
-      typedEl.textContent = currentPhrase.substring(0, charIndex - 1);
-      charIndex--;
-      typingSpeed = 35;
-    } else {
-      typedEl.textContent = currentPhrase.substring(0, charIndex + 1);
-      charIndex++;
-      typingSpeed = 75;
-    }
-
-    if (!isDeleting && charIndex === currentPhrase.length) {
-      isDeleting = true;
-      typingSpeed = 1800;
-    } else if (isDeleting && charIndex === 0) {
-      isDeleting = false;
-      phraseIndex = (phraseIndex + 1) % phrases.length;
-      typingSpeed = 400;
-    }
-
-    setTimeout(type, typingSpeed);
-  }
-
-  type();
-}
-
-// ==========================================
-// 6. ANIMATED HUD STAT COUNTERS
-// ==========================================
-function initStatsCounters() {
-  const statNumbers = document.querySelectorAll(".hud-number");
-  let animated = false;
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting && !animated) {
-          animated = true;
-          statNumbers.forEach((el) => {
-            const target = parseInt(el.getAttribute("data-count"), 10);
-            animateCount(el, target, 1600);
-          });
-        }
-      });
-    },
-    { threshold: 0.3 }
-  );
-
-  const statsHud = document.querySelector(".hero-stats-hud");
-  if (statsHud) observer.observe(statsHud);
-
-  function animateCount(el, target, duration) {
-    let start = 0;
-    const startTime = performance.now();
-
-    function update(now) {
-      const elapsed = now - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      const ease = 1 - Math.pow(1 - progress, 3);
-      const current = Math.floor(ease * target);
-      el.textContent = current;
-
-      if (progress < 1) {
-        requestAnimationFrame(update);
-      } else {
-        el.textContent = target;
-      }
-    }
-
-    requestAnimationFrame(update);
-  }
-}
-
-// ==========================================
-// 7. SKILLS FILTERING (SMOOTH GLIDING BLUE LIGHT)
-// ==========================================
-function initSkillsFilter() {
-  const tabsContainer = document.querySelector(".filter-tabs");
-  const filterTabs = document.querySelectorAll(".filter-tab");
-  const skillCards = document.querySelectorAll(".skill-card");
-  let glider = document.getElementById("filterTabGlider");
-
-  if (!filterTabs.length || !tabsContainer) return;
-
-  // Ensure glider element exists
-  if (!glider) {
-    glider = document.createElement("div");
-    glider.className = "filter-tab-glider";
-    glider.id = "filterTabGlider";
-    glider.setAttribute("aria-hidden", "true");
-    tabsContainer.prepend(glider);
-  }
-
-  // Move the blue glowing glider directly to the target tab
-  function moveGliderToTab(tab) {
-    if (!glider || !tab) return;
-    const left = tab.offsetLeft;
-    const width = tab.offsetWidth;
-
-    glider.style.transform = `translate3d(${left}px, 0, 0)`;
-    glider.style.width = `${width}px`;
-  }
-
-  // Initial positioning: immediately match active tab without initial flash
-  const initialActive = document.querySelector(".filter-tab.active") || filterTabs[0];
-  if (initialActive) {
-    moveGliderToTab(initialActive);
-    glider.style.opacity = "1";
-
-    // Enable smooth CSS slide animation after initial paint
-    setTimeout(() => {
-      moveGliderToTab(initialActive);
-      glider.classList.add("glider-animated");
-    }, 60);
-
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(() => {
-        const currentActive = document.querySelector(".filter-tab.active");
-        if (currentActive) moveGliderToTab(currentActive);
-      });
-    }
-  }
-
-  filterTabs.forEach((tab) => {
-    tab.addEventListener("click", (e) => {
-      e.preventDefault();
-      if (tab.classList.contains("active")) return;
-
-      filterTabs.forEach((t) => t.classList.remove("active"));
-      tab.classList.add("active");
-
-      // Smoothly slide the blue light over to the clicked tab!
-      moveGliderToTab(tab);
-
-      // Filter skill cards
-      const filter = tab.getAttribute("data-filter");
-      skillCards.forEach((card) => {
-        const category = card.getAttribute("data-category");
-        if (filter === "all" || category === filter) {
-          card.classList.remove("hidden");
-          card.style.opacity = "0";
-          card.style.transform = "translateY(8px)";
-          setTimeout(() => {
-            card.style.transition = "opacity 0.3s ease, transform 0.3s ease";
-            card.style.opacity = "1";
-            card.style.transform = "translateY(0)";
-          }, 30);
-        } else {
-          card.classList.add("hidden");
-        }
-      });
-    });
-  });
-
-  // Re-align on window resize only (debounced so it never cancels tab clicks)
-  let resizeTimer;
-  window.addEventListener("resize", () => {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(() => {
-      const currentActive = document.querySelector(".filter-tab.active");
-      if (currentActive) moveGliderToTab(currentActive);
-    }, 100);
-  });
-}
-
-// ==========================================
-// 8. INTERACTIVE COMMAND DECK (TERMINAL)
-// ==========================================
-function initInteractiveTerminal() {
-  const form = document.getElementById("terminalForm");
-  const input = document.getElementById("terminalInput");
-  const body = document.getElementById("terminalBody");
-  const chips = document.querySelectorAll(".cmd-chip");
-
-  if (!form || !input || !body) return;
-
-  const commandHistory = [];
-  let historyIndex = -1;
-
-  chips.forEach((chip) => {
-    chip.addEventListener("click", () => {
-      const cmd = chip.getAttribute("data-cmd");
-      executeCommand(cmd);
-      input.focus();
-    });
-  });
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const cmd = input.value.trim();
-    if (!cmd) return;
-    commandHistory.push(cmd);
-    historyIndex = commandHistory.length;
-    executeCommand(cmd);
-    input.value = "";
-  });
-
-  input.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowUp") {
-      if (historyIndex > 0) {
-        historyIndex--;
-        input.value = commandHistory[historyIndex];
-      }
-    } else if (e.key === "ArrowDown") {
-      if (historyIndex < commandHistory.length - 1) {
-        historyIndex++;
-        input.value = commandHistory[historyIndex];
-      } else {
-        historyIndex = commandHistory.length;
-        input.value = "";
-      }
-    }
-  });
-
-  function executeCommand(rawCommand) {
-    appendLine(`ayush@ai-station:~$ ${escapeHtml(rawCommand)}`, "term-prompt-line");
-
-    const cmd = rawCommand.toLowerCase().trim();
-    const parts = cmd.split(" ");
-    const root = parts[0];
-
-    switch (root) {
-      case "help":
-        appendLine(`
-<span class="term-cyan">AYUSH'S TERMINAL COMMANDS:</span>
-  • <span class="term-yellow">about</span>       - Learn about Ayush Namballa & AI Aspirations
-  • <span class="term-yellow">skills</span>      - Display technical arsenal & ML proficiencies
-  • <span class="term-yellow">projects</span>    - List highlighted AI & web projects
-  • <span class="term-yellow">python</span>      - Inspect all 14 Python Desktop GUIs & AI scripts
-  • <span class="term-yellow">contact</span>     - Show direct communication channels
-  • <span class="term-yellow">github</span>      - Print GitHub repository link
-  • <span class="term-yellow">matrix</span>      - Trigger digital cipher animation
-  • <span class="term-yellow">clear</span>       - Clear terminal output
-  • <span class="term-yellow">date</span>        - Display current UTC timestamp
-  • <span class="term-yellow">echo [text]</span> - Repeat back message
-        `);
-        break;
-
-      case "about":
-        appendLine(`
-<span class="term-cyan">ABOUT // ${USER_CONFIG.name}</span>
-Role: ${USER_CONFIG.role}
-Email: ${USER_CONFIG.email}
-GitHub: <a href="${USER_CONFIG.socials.github}" target="_blank" class="term-yellow">${USER_CONFIG.socials.github}</a>
-Status: ${USER_CONFIG.status}
-
-Student passionate about Artificial Intelligence, Machine Learning algorithms, and building modern software.
-        `);
-        break;
-
-      case "skills":
-        appendLine(`
-<span class="term-cyan">TECHNICAL ARSENAL:</span>
-  • <span class="term-yellow">[AI & ML]</span>      Machine Learning, Deep Learning, LLMs, Vector Embeddings
-  • <span class="term-green">[Languages]</span>    Python (PyQt5, APIs, Automation), JavaScript, HTML5/CSS3, DSA
-  • <span class="term-purple">[Dev & Tools]</span>   Git & GitHub, AI Agent Frameworks, VS Code
-        `);
-        break;
-
-      case "projects":
-        let projectListHtml = `<span class="term-cyan">FEATURED WORK:</span><br>`;
-        USER_CONFIG.projects.forEach((p, idx) => {
-          projectListHtml += `[0${idx + 1}] <strong class="term-yellow">${p.title}</strong> (${p.category})<br>    ↳ ${p.description}<br>`;
-        });
-        projectListHtml += `<br><span class="term-cyan">Tip: Type '<span class="term-yellow">python</span>' to see the detailed 14-program breakdown!</span>`;
-        appendLine(projectListHtml);
-        break;
-
-      case "python":
-      case "pyapps":
-      case "lab":
-        appendLine(`
-<span class="term-cyan">=====================================================</span><br>
-<span class="term-cyan">🧠 AYUSH NAMBALLA // PYTHON &amp; AI LAB [14 SHIPPED APPS]</span><br>
-<span class="term-cyan">=====================================================</span><br>
-<strong class="term-yellow">1. DESKTOP GUI APPLICATIONS (PyQt5):</strong><br>
-  • <span class="term-green">weather app.py</span>        - Live Weather App (OpenWeather REST API, Conditions, Emojis)<br>
-  • <span class="term-green">Digital clock.py</span>      - Cyber Digital Clock Widget (QTimer 1000ms, Date &amp; Status)<br>
-  • <span class="term-green">stop watch.py</span>         - Millisecond Precision Stopwatch (10ms Resolution, Start/Stop/Reset)<br>
-<br>
-<strong class="term-yellow">2. SYSTEM UTILITIES, AUTOMATION &amp; MEDIA:</strong><br>
-  • <span class="term-green">Qr code Generator.py</span>  - Automated URL-to-PNG QR Code Generator (qrcode library)<br>
-  • <span class="term-green">Banking Program.py</span>    - Modular Bank Manager (Match-case, Deposit, Overdraft Guard)<br>
-  • <span class="term-green">To Do List.py</span>         - Dynamic Task Organizer (Add, Remove by Index, Enumerate)<br>
-  • <span class="term-green">Shopping Cart.py</span>      - Grocery Pricing Engine (Dictionary Hash, Quantity Multipliers)<br>
-  • <span class="term-green">Password Generator.py</span>  - Cryptographic Pass Generator (ASCII Letters, Digits, Punctuation)<br>
-<br>
-<strong class="term-yellow">3. GAME SIMULATIONS &amp; LOGIC ENGINES:</strong><br>
-  • <span class="term-green">Slot Machine.py</span>       - Casino Emoji Reel (☠️🦅🐬❤️) with 10x Jackpot Multiplier<br>
-  • <span class="term-green">Rock Paper Scissors.py</span> - AI Adversary Duel (Case-insensitive Parser, Win/Loss Matrix)<br>
-  • <span class="term-green">quiz.py</span>               - Interactive Science Quiz Assessment with % Grading<br>
-  • <span class="term-green">Number Guessing.py</span>    - 1-1000 Binary Search Hints &amp; Attempt Tracker<br>
-  • <span class="term-green">Timer.py</span>              - Formatted HH:MM:SS Countdown Loop (Modulo Arithmetic)<br>
-  • <span class="term-green">Calculator.py</span>         - Zero-Division Guarded Arithmetic Processor (.2f Precision)<br>
-<span class="term-cyan">Tip: Click 'Explore All 14 Apps' on the Python card above to inspect each card in the interactive modal!</span>
-        `);
-        break;
-
-      case "contact":
-        appendLine(`
-<span class="term-cyan">COMMUNICATION CHANNELS:</span>
-  • Email:  <a href="mailto:${USER_CONFIG.email}" class="term-yellow">${USER_CONFIG.email}</a>
-  • GitHub: <a href="${USER_CONFIG.socials.github}" target="_blank" class="term-yellow">${USER_CONFIG.socials.github}</a>
-        `);
-        break;
-
-      case "github":
-        appendLine(`
-<span class="term-green">AYUSH'S GITHUB:</span> <a href="${USER_CONFIG.socials.github}" target="_blank" class="term-yellow">${USER_CONFIG.socials.github}</a>
-        `);
-        break;
-
-      case "matrix":
-        runMatrixRain();
-        break;
-
-      case "clear":
-        body.innerHTML = "";
-        break;
-
-      case "date":
-        appendLine(`<span class="term-green">${new Date().toUTCString()}</span>`);
-        break;
-
-      case "echo":
-        const text = parts.slice(1).join(" ");
-        appendLine(escapeHtml(text || "echo: nothing to repeat"));
-        break;
-
-      default:
-        appendLine(`<span class="term-red">nexus: command not found: '${escapeHtml(rawCommand)}'. Type 'help' for available commands.</span>`);
-        break;
-    }
-
-    body.scrollTop = body.scrollHeight;
-  }
-
-  function appendLine(htmlContent, extraClass = "") {
-    const line = document.createElement("div");
-    line.className = `term-line ${extraClass}`;
-    line.innerHTML = htmlContent;
-    body.appendChild(line);
-  }
-
-  function runMatrixRain() {
-    appendLine(`<span class="term-green">INITIALIZING AI NEURAL CIPHER STREAM...</span>`);
-    const streamLine = document.createElement("div");
-    streamLine.className = "term-line term-green";
-    body.appendChild(streamLine);
-
-    const chars = "01010101ABCDEF0123456789$#@%&*";
-    let count = 0;
-    const interval = setInterval(() => {
-      let chunk = "";
-      for (let i = 0; i < 40; i++) {
-        chunk += chars[Math.floor(Math.random() * chars.length)];
-      }
-      streamLine.textContent = chunk;
-      count++;
-      if (count > 25) {
-        clearInterval(interval);
-        streamLine.textContent = "AI SYSTEM SYNCHRONIZED. STATUS: EXCELLENT.";
-      }
-      body.scrollTop = body.scrollHeight;
-    }, 60);
-  }
-}
-
-// ==========================================
-// 9. PROJECT MODAL ENGINE
-// ==========================================
-window.openProjectModal = function (index) {
-  const project = USER_CONFIG.projects[index];
-  if (!project) return;
-
-  const modal = document.getElementById("projectModal");
-  const content = document.getElementById("modalContent");
-  if (!modal || !content) return;
-
-  let featuresList = project.features.map((f) => `<li>${f}</li>`).join("");
-  let tagsList = project.tech.map((t) => `<span class="tech-tag">${t}</span>`).join("");
-
-  let catalogHtml = "";
-  if (project.catalog && project.catalog.length > 0) {
-    catalogHtml = `
-      <div class="python-catalog-header">
-        <h4 style="font-size: 1.15rem; color: #ffffff; margin-bottom: 6px; font-family: var(--font-heading);">Engineered Applications Catalog:</h4>
-        <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-bottom: 12px;">Complete suite of 14 Python programs built across GUI frameworks, REST API clients, system automation scripts, and game engines.</p>
-        <div class="catalog-stats-row">
-          <div class="catalog-stat-badge">Total Programs: <strong>14</strong></div>
-          <div class="catalog-stat-badge">PyQt5 Desktop GUIs: <strong>3</strong></div>
-          <div class="catalog-stat-badge">System &amp; Media Tools: <strong>5</strong></div>
-          <div class="catalog-stat-badge">Game &amp; Logic Engines: <strong>6</strong></div>
-        </div>
-      </div>
-      <div class="python-apps-container">
-        ${project.catalog
-          .map(
-            (cat) => `
-          <div class="python-category-section">
-            <div class="python-category-title">
-              <span>${cat.category}</span>
-              <span class="category-count-badge">${cat.items.length} Programs</span>
-            </div>
-            <div class="python-cards-grid">
-              ${cat.items
-                .map(
-                  (item) => `
-                <div class="python-app-item">
-                  <div class="app-item-top">
-                    <span class="app-item-name">${item.name}</span>
-                    <span class="app-file-tag">${item.file}</span>
-                  </div>
-                  <p class="app-item-desc">${item.desc}</p>
-                  <div class="app-item-tech">
-                    ${item.tech.map((t) => `<span class="app-tech-pill">${t}</span>`).join("")}
-                  </div>
-                </div>
-              `
-                )
-                .join("")}
-            </div>
-          </div>
-        `
-          )
-          .join("")}
-      </div>
-    `;
-  }
-
-  content.innerHTML = `
-    <div class="project-modal-header" style="margin-bottom: 20px;">
-      <span class="preview-pill" style="margin-bottom: 8px; display: inline-block;">${project.category}</span>
-      <h3 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; margin-bottom: 6px;">${project.title}</h3>
-      <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-subtle);">Year: ${project.year} // Developer: ${USER_CONFIG.name}</span>
-    </div>
-    <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.7; margin-bottom: 20px;">${project.description}</p>
-    
-    ${catalogHtml}
-
-    <h4 style="font-size: 1rem; color: #ffffff; margin-bottom: 10px; margin-top: 24px;">Core Engineering Highlights:</h4>
-    <ul style="color: var(--text-muted); padding-left: 20px; font-size: 0.95rem; line-height: 1.7; margin-bottom: 24px;">
-      ${featuresList}
-    </ul>
-
-    <h4 style="font-size: 1rem; color: #ffffff; margin-bottom: 10px;">Technologies &amp; Libraries:</h4>
-    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px;">
-      ${tagsList}
-    </div>
-
-    <div style="display: flex; gap: 14px; flex-wrap: wrap;">
-      <a href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-        <span>View on GitHub</span>
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-      </a>
-    </div>
-  `;
-
-  modal.classList.add("active");
-  document.body.style.overflow = "hidden";
-};
-
-// Close modal handlers
-const projectModal = document.getElementById("projectModal");
-const modalCloseBtn = document.getElementById("modalCloseBtn");
-
-if (modalCloseBtn && projectModal) {
-  modalCloseBtn.addEventListener("click", () => {
-    projectModal.classList.remove("active");
-    document.body.style.overflow = "";
-  });
-
-  projectModal.addEventListener("click", (e) => {
-    if (e.target === projectModal) {
-      projectModal.classList.remove("active");
-      document.body.style.overflow = "";
-    }
-  });
-}
-
-window.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && projectModal) {
-    projectModal.classList.remove("active");
-    document.body.style.overflow = "";
-  }
-});
-
-// ==========================================
-// 10. CLIPBOARD COPY UTILITY
-// ==========================================
-function initClipboardCopy() {
-  const copyBtn = document.getElementById("copyEmailBtn");
-  const copyTooltip = document.getElementById("copyTooltip");
-  const emailDisplay = document.getElementById("emailDisplay");
-
-  if (!copyBtn || !emailDisplay) return;
-
-  copyBtn.addEventListener("click", () => {
-    const email = emailDisplay.textContent.trim();
-    navigator.clipboard
-      .writeText(email)
-      .then(() => {
-        copyTooltip.textContent = "Copied!";
-        copyBtn.classList.add("active");
-        showToast("Ayush's email copied to clipboard!", "success");
-
-        setTimeout(() => {
-          copyTooltip.textContent = "Copy";
-          copyBtn.classList.remove("active");
-        }, 2200);
-      })
-      .catch(() => {
-        showToast("Could not auto-copy, please copy manually.", "error");
-      });
-  });
-}
-
-// ==========================================
-// 11. CONTACT FORM TRANSMISSION ENGINE
-// ==========================================
-// 11. LIVE CONTACT FORM TRANSMISSION ENGINE
-// ==========================================
-function initContactForm() {
-  const form = document.getElementById("contactForm");
-  const submitBtn = document.getElementById("submitBtn");
-  const statusMsg = document.getElementById("formStatusMsg");
-
-  if (!form || !submitBtn) return;
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-
-    const name = document.getElementById("senderName").value.trim();
-    const email = document.getElementById("senderEmail").value.trim();
-    const subject = document.getElementById("messageSubject").value.trim();
-    const message = document.getElementById("messageBody").value.trim();
-
-    if (!name || !email || !message) {
-      showToast("Please fill out all required fields.", "error");
-      return;
-    }
-
-    submitBtn.disabled = true;
-    const originalText = submitBtn.querySelector(".btn-text").textContent;
-    submitBtn.querySelector(".btn-text").textContent = "Transmitting to Ayush...";
-
-    // Live AJAX dispatch directly to Ayush's email via FormSubmit
-    fetch("https://formsubmit.co/ajax/namballaayus@gmail.com", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json"
-      },
-      body: JSON.stringify({
-        name: name,
-        email: email,
-        _subject: `[Portfolio Transmission] ${subject} — from ${name}`,
-        message: message,
-        _template: "table",
-        _captcha: "false"
-      })
-    })
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
-        return res.json();
-      })
-      .then((data) => {
-        submitBtn.disabled = false;
-        submitBtn.querySelector(".btn-text").textContent = originalText;
-        form.reset();
-
-        if (statusMsg) {
-          statusMsg.className = "form-status-message success";
-          statusMsg.textContent = `Transmission delivered! Message forwarded to Ayush's inbox (namballaayus@gmail.com). Ayush will respond to ${email} soon.`;
-          statusMsg.style.display = "block";
-          setTimeout(() => {
-            statusMsg.style.display = "none";
-          }, 8000);
-        }
-
-        showToast("Message successfully delivered to Ayush!", "success");
-      })
-      .catch((err) => {
-        console.warn("Contact transmission warning:", err);
-        submitBtn.disabled = false;
-        submitBtn.querySelector(".btn-text").textContent = originalText;
-
-        // Graceful resilient fallback: direct mailto trigger link
-        const mailtoUrl = `mailto:namballaayus@gmail.com?subject=${encodeURIComponent(
-          subject
-        )}&body=${encodeURIComponent(
-          `From: ${name} (${email})\n\n${message}`
-        )}`;
-
-        if (statusMsg) {
-          statusMsg.className = "form-status-message info";
-          statusMsg.innerHTML = `Offline / Network filter detected. <a href="${mailtoUrl}" style="color: var(--accent-cyan); text-decoration: underline; font-weight: 600;">Click here to send directly via your email client</a>.`;
-          statusMsg.style.display = "block";
-        }
-
-        showToast("Fallback link ready. Click status link to email.", "info");
-      });
-  });
-}
-
-// ==========================================
-// 12. TOAST NOTIFICATION ENGINE
-// ==========================================
-function showToast(message, type = "info") {
-  const container = document.getElementById("toastContainer");
-  if (!container) return;
-
-  const toast = document.createElement("div");
-  toast.className = "toast";
-
-  const icon = type === "success" ? "🧠" : "ℹ️";
-  toast.innerHTML = `<span>${icon}</span> <span>${escapeHtml(message)}</span>`;
-
-  container.appendChild(toast);
-
-  setTimeout(() => {
-    toast.style.transition = "opacity 0.4s ease, transform 0.4s ease";
-    toast.style.opacity = "0";
-    toast.style.transform = "translateX(50px)";
-    setTimeout(() => toast.remove(), 400);
-  }, 3500);
-}
-
-// ==========================================
-// 13. NAVBAR SCROLL AND ACTIVE SPY
-// ==========================================
-function initNavbarScroll() {
-  const navbarWrapper = document.querySelector(".navbar-wrapper");
-  const navLinks = document.querySelectorAll(".nav-link");
-  const sections = document.querySelectorAll("section[id]");
-
-  window.addEventListener("scroll", () => {
-    if (window.scrollY > 40) {
-      navbarWrapper?.classList.add("scrolled");
-    } else {
-      navbarWrapper?.classList.remove("scrolled");
-    }
-
-    let currentId = "";
-    sections.forEach((sec) => {
-      const top = sec.offsetTop - 120;
-      const height = sec.offsetHeight;
-      if (window.scrollY >= top && window.scrollY < top + height) {
-        currentId = sec.getAttribute("id");
-      }
-    });
-
-    navLinks.forEach((link) => {
-      link.classList.remove("active");
-      if (link.getAttribute("href") === `#${currentId}`) {
-        link.classList.add("active");
-      }
-    });
-  });
-}
-
-// ==========================================
-// 14. MOBILE MENU DRAWER
-// ==========================================
 function initMobileMenu() {
-  const btn = document.getElementById("mobileMenuBtn");
-  const navLinks = document.getElementById("navLinks");
-
-  if (!btn || !navLinks) return;
+  const btn = document.getElementById("menuToggle");
+  const nav = document.getElementById("siteNav");
+  if (!btn || !nav) return;
 
   btn.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("mobile-open");
-    btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+    btn.textContent = open ? "Close" : "Menu";
   });
 
-  navLinks.querySelectorAll("a").forEach((a) => {
+  nav.querySelectorAll("a").forEach((a) => {
     a.addEventListener("click", () => {
-      navLinks.classList.remove("mobile-open");
+      nav.classList.remove("open");
       btn.setAttribute("aria-expanded", "false");
+      btn.textContent = "Menu";
     });
   });
 }
 
-// ==========================================
-// 15. HTML ESCAPE HELPER
-// ==========================================
+function initScrollSpy() {
+  const links = document.querySelectorAll(".site-nav a[href^='#']");
+  const sections = document.querySelectorAll("main section[id]");
+  if (!links.length || !sections.length) return;
+
+  function update() {
+    const y = window.scrollY + 120;
+    let activeId = "";
+    sections.forEach((sec) => {
+      if (y >= sec.offsetTop && y < sec.offsetTop + sec.offsetHeight) {
+        activeId = sec.id;
+      }
+    });
+    links.forEach((link) => {
+      link.classList.toggle("active", link.getAttribute("href") === `#${activeId}`);
+    });
+  }
+
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+}
+
+/* Collapsible Project Panels (closed by default, open on button click) */
+function initCollapsiblePanels() {
+  const toggleProjectsBtn = document.getElementById("toggleProjectsBtn");
+  const projectsPanel = document.getElementById("projectsPanel");
+  const toggleDsaPanelBtn = document.getElementById("toggleDsaPanelBtn");
+  const dsaPanel = document.getElementById("dsaPanel");
+  const jumpToDsaLink = document.getElementById("jumpToDsaLink");
+
+  if (toggleProjectsBtn && projectsPanel) {
+    toggleProjectsBtn.addEventListener("click", () => {
+      const willOpen = projectsPanel.hidden;
+      projectsPanel.hidden = !willOpen;
+      toggleProjectsBtn.setAttribute("aria-expanded", String(willOpen));
+      toggleProjectsBtn.textContent = willOpen ? "Hide projects" : "Show projects";
+    });
+  }
+
+  if (toggleDsaPanelBtn && dsaPanel) {
+    toggleDsaPanelBtn.addEventListener("click", () => {
+      const willOpen = dsaPanel.hidden;
+      dsaPanel.hidden = !willOpen;
+      toggleDsaPanelBtn.setAttribute("aria-expanded", String(willOpen));
+      toggleDsaPanelBtn.textContent = willOpen ? "Hide solutions" : `Show ${dsaProblems.length} solutions`;
+    });
+  }
+
+  if (jumpToDsaLink && dsaPanel && toggleDsaPanelBtn) {
+    jumpToDsaLink.addEventListener("click", () => {
+      if (dsaPanel.hidden) {
+        dsaPanel.hidden = false;
+        toggleDsaPanelBtn.setAttribute("aria-expanded", "true");
+        toggleDsaPanelBtn.textContent = "Hide solutions";
+      }
+    });
+  }
+
+  document.querySelectorAll("[data-toggle-target]").forEach((btn) => {
+    const targetId = btn.getAttribute("data-toggle-target");
+    const panel = targetId ? document.getElementById(targetId) : null;
+    if (!panel) return;
+    const showLabel = btn.getAttribute("data-show-label") || "Show";
+    const hideLabel = btn.getAttribute("data-hide-label") || "Hide";
+
+    btn.addEventListener("click", () => {
+      const willOpen = panel.hidden;
+      panel.hidden = !willOpen;
+      btn.setAttribute("aria-expanded", String(willOpen));
+      btn.textContent = willOpen ? hideLabel : showLabel;
+    });
+  });
+}
+
+/* Python Mini-Projects Interactive Explorer */
+function initPythonExplorer() {
+  const tabs = document.querySelectorAll("[data-pycat]");
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      currentPyCat = tab.getAttribute("data-pycat") || "all";
+      tabs.forEach((t) => {
+        const isActive = t === tab;
+        t.classList.toggle("active", isActive);
+        t.setAttribute("aria-selected", String(isActive));
+      });
+      const visible = getFilteredPython();
+      if (visible.length && !visible.some((p) => p.file === selectedPyFile)) {
+        selectedPyFile = visible[0].file;
+      }
+      renderPythonExplorer();
+    });
+  });
+
+  renderPythonExplorer();
+}
+
+function getFilteredPython() {
+  if (currentPyCat === "all") return PYTHON_PROJECTS;
+  return PYTHON_PROJECTS.filter((p) => p.category === currentPyCat);
+}
+
+function renderPythonExplorer() {
+  const listEl = document.getElementById("pythonFileList");
+  const detailEl = document.getElementById("pythonFileDetail");
+  if (!listEl || !detailEl) return;
+
+  const items = getFilteredPython();
+  listEl.innerHTML = items.map((p) => `
+    <li class="file-item">
+      <button type="button" data-file="${escapeAttr(p.file)}" class="${p.file === selectedPyFile ? "active" : ""}">
+        <span class="mono">${escapeHtml(p.file)}</span>
+        <span class="file-cat">${escapeHtml(p.catLabel)}</span>
+      </button>
+    </li>
+  `).join("");
+
+  listEl.querySelectorAll("button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      selectedPyFile = btn.getAttribute("data-file") || "";
+      renderPythonExplorer();
+    });
+  });
+
+  const active = items.find((p) => p.file === selectedPyFile) || items[0];
+  if (!active) return;
+
+  const blobUrl = `https://github.com/${PY_REPO}/blob/main/${encodeURIComponent(active.file)}`;
+  detailEl.innerHTML = `
+    <div class="file-detail-head">
+      <span class="file-detail-title">${escapeHtml(active.name)}</span>
+      <span class="mono muted">${escapeHtml(active.file)}</span>
+    </div>
+    <p class="file-detail-desc">${escapeHtml(active.desc)}</p>
+    <div class="file-detail-meta">
+      <span class="mono muted">${escapeHtml(active.stack)}</span>
+      <a href="${blobUrl}" target="_blank" rel="noopener noreferrer" class="text-link">Open on GitHub</a>
+    </div>
+  `;
+}
+
+/* Topic Distribution Bar Chart */
+function renderTopicChart() {
+  const container = document.getElementById("topicBarChart");
+  if (!container) return;
+
+  const counts = {};
+  dsaProblems.forEach((p) => {
+    counts[p.topic] = (counts[p.topic] || 0) + 1;
+  });
+
+  const maxCount = Math.max(1, ...Object.values(counts));
+  const topics = [...new Set([...TOPIC_ORDER, ...Object.keys(counts)])].filter((t) => counts[t] > 0);
+
+  container.innerHTML = topics.map((topic) => {
+    const count = counts[topic] || 0;
+    const pct = Math.max(2, Math.round((count / maxCount) * 100));
+    const label = TOPIC_LABELS[topic] || topic;
+    return `
+      <div class="bar-row">
+        <span class="bar-name">${escapeHtml(label)}</span>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+        <span class="bar-count">${count}</span>
+      </div>
+    `;
+  }).join("");
+}
+
+/* DSA Searchable Table */
+function initDsaIndex() {
+  const searchInput = document.getElementById("dsaSearch");
+  const topicTabs = document.querySelectorAll("#dsaTopicTabs .seg-tab");
+  const toggleBtn = document.getElementById("toggleAllDsaBtn");
+
+  if (searchInput) {
+    searchInput.addEventListener("input", () => {
+      currentDsaQuery = searchInput.value.trim().toLowerCase();
+      renderDsaTable();
+    });
+  }
+
+  topicTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      currentDsaTopic = tab.getAttribute("data-topic") || "all";
+      topicTabs.forEach((t) => {
+        const isActive = t === tab;
+        t.classList.toggle("active", isActive);
+        t.setAttribute("aria-selected", String(isActive));
+      });
+      renderDsaTable();
+    });
+  });
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener("click", () => {
+      showAllDsa = !showAllDsa;
+      renderDsaTable();
+    });
+  }
+
+  renderDsaTable();
+}
+
+function getFilteredDsa() {
+  return dsaProblems.filter((p) => {
+    const topicMatch = currentDsaTopic === "all" || p.topic === currentDsaTopic;
+    if (!topicMatch) return false;
+    if (!currentDsaQuery) return true;
+    const haystack = `${p.num} ${p.title} ${p.topic} ${p.path}`.toLowerCase();
+    return haystack.includes(currentDsaQuery);
+  });
+}
+
+function renderDsaTable() {
+  const tbody = document.getElementById("dsaTableBody");
+  const countEl = document.getElementById("dsaResultCount");
+  const uniqueEl = document.getElementById("dsaUniqueNote");
+  const toggleBtn = document.getElementById("toggleAllDsaBtn");
+  if (!tbody) return;
+
+  const filtered = getFilteredDsa();
+  const limit = showAllDsa || currentDsaQuery || currentDsaTopic !== "all" ? filtered.length : 24;
+  const visible = filtered.slice(0, limit);
+
+  if (countEl) {
+    countEl.textContent = `Showing ${visible.length} of ${filtered.length} files`;
+  }
+
+  if (uniqueEl) {
+    const uniqueCount = new Set(dsaProblems.map((p) => p.num).filter((n) => n > 0)).size;
+    uniqueEl.textContent = `${uniqueCount} unique problems`;
+  }
+
+  if (toggleBtn) {
+    if (currentDsaQuery || currentDsaTopic !== "all" || filtered.length <= 24) {
+      toggleBtn.style.display = "none";
+    } else {
+      toggleBtn.style.display = "inline-flex";
+      toggleBtn.textContent = showAllDsa ? "Show first 24 files" : `Show all ${filtered.length} files`;
+    }
+  }
+
+  if (!visible.length) {
+    tbody.innerHTML = `<tr><td colspan="4" class="empty-cell">No matching solution files found.</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = visible.map((p) => {
+    const encodedPath = p.path.split("/").map(encodeURIComponent).join("/");
+    const url = `https://github.com/${DSA_REPO}/blob/main/${encodedPath}`;
+    const label = TOPIC_LABELS[p.topic] || p.topic;
+    return `
+      <tr>
+        <td class="col-num">${p.num || "-"}</td>
+        <td>${escapeHtml(p.title)}</td>
+        <td class="col-topic">${escapeHtml(label)}</td>
+        <td class="col-link"><a href="${url}" target="_blank" rel="noopener noreferrer" class="text-link">View</a></td>
+      </tr>
+    `;
+  }).join("");
+}
+
+function renderDsaSkeleton(rows = 6) {
+  const tbody = document.getElementById("dsaTableBody");
+  if (!tbody) return;
+  let html = "";
+  for (let i = 0; i < rows; i++) {
+    html += `
+      <tr aria-hidden="true">
+        <td class="col-num"><span class="skeleton-line skeleton-short"></span></td>
+        <td><span class="skeleton-line skeleton-long"></span></td>
+        <td class="col-topic"><span class="skeleton-line skeleton-med"></span></td>
+        <td class="col-link"><span class="skeleton-line skeleton-short" style="margin-left:auto;"></span></td>
+      </tr>
+    `;
+  }
+  tbody.innerHTML = html;
+}
+
+/* Live GitHub API Sync with Skeleton Loading State */
+function initGithubSyncButton() {
+  const btn = document.getElementById("refreshGithubBtn");
+  if (!btn) return;
+  btn.addEventListener("click", () => syncFromGithub(btn));
+}
+
+async function syncFromGithub(btn) {
+  const statusEl = document.getElementById("syncStatus");
+  const lastPushEl = document.getElementById("dsaLastPush");
+  const dsaPanel = document.getElementById("dsaPanel");
+  const toggleDsaPanelBtn = document.getElementById("toggleDsaPanelBtn");
+  if (dsaPanel && dsaPanel.hidden) {
+    dsaPanel.hidden = false;
+    if (toggleDsaPanelBtn) {
+      toggleDsaPanelBtn.setAttribute("aria-expanded", "true");
+      toggleDsaPanelBtn.textContent = "Hide solutions";
+    }
+  }
+  btn.disabled = true;
+  btn.textContent = "Syncing...";
+  if (statusEl) statusEl.textContent = "Syncing from GitHub";
+  renderDsaSkeleton(8);
+
+  try {
+    const [userRes, repoRes, treeRes] = await Promise.all([
+      fetch(`https://api.github.com/users/${GITHUB_USER}`),
+      fetch(`https://api.github.com/repos/${DSA_REPO}`),
+      fetch(`https://api.github.com/repos/${DSA_REPO}/git/trees/main?recursive=1`)
+    ]);
+
+    if (!userRes.ok || !repoRes.ok || !treeRes.ok) {
+      throw new Error("GitHub API rate limit or network error");
+    }
+
+    const userData = await userRes.json();
+    const repoData = await repoRes.json();
+    const treeData = await treeRes.json();
+
+    const parsed = (treeData.tree || [])
+      .filter((item) => item.type === "blob" && item.path.includes("/"))
+      .map((item) => {
+        const idx = item.path.indexOf("/");
+        const topic = item.path.slice(0, idx);
+        const fname = item.path.slice(idx + 1);
+        const m = fname.match(/^(\d+)\s*\.\s*(.+)$/);
+        return {
+          num: m ? parseInt(m[1], 10) : 0,
+          title: m ? m[2].trim() : fname,
+          topic,
+          path: item.path
+        };
+      })
+      .sort((a, b) => (a.num - b.num) || a.topic.localeCompare(b.topic));
+
+    if (parsed.length) {
+      dsaProblems = parsed;
+      const uniqueCount = new Set(parsed.map((p) => p.num).filter((n) => n > 0)).size;
+      setText("metricUnique", uniqueCount);
+      setText("metricFiles", parsed.length);
+    }
+
+    if (typeof userData.public_repos === "number") {
+      setText("metricRepos", userData.public_repos);
+    }
+
+    if (repoData.pushed_at && lastPushEl) {
+      const dt = new Date(repoData.pushed_at);
+      lastPushEl.textContent = dt.toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric"
+      });
+    }
+
+    renderTopicChart();
+    renderDsaTable();
+    if (statusEl) statusEl.textContent = "Live from GitHub API";
+    showToast("Synced latest data from GitHub.");
+  } catch (err) {
+    renderDsaTable();
+    if (statusEl) statusEl.textContent = "Using saved snapshot";
+    showToast("Could not reach GitHub API. Showing saved snapshot.");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "Sync from GitHub";
+  }
+}
+
+/* Clipboard Copy */
+function initCopyEmail() {
+  const btn = document.getElementById("copyEmailBtn");
+  const emailEl = document.getElementById("emailDisplay");
+  if (!btn || !emailEl) return;
+
+  btn.addEventListener("click", async () => {
+    const email = emailEl.textContent.trim();
+    try {
+      await navigator.clipboard.writeText(email);
+      btn.textContent = "Copied";
+      showToast("Email copied to clipboard.");
+      setTimeout(() => { btn.textContent = "Copy"; }, 1800);
+    } catch {
+      showToast(`Email: ${email}`);
+    }
+  });
+}
+
+/* Contact Form */
+function initContactForm() {
+  const form = document.getElementById("contactForm");
+  const statusEl = document.getElementById("formStatusMsg");
+  const submitBtn = document.getElementById("submitBtn");
+  if (!form || !statusEl || !submitBtn) return;
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Sending...";
+    statusEl.className = "form-status mono";
+    statusEl.textContent = "";
+
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${EMAIL_ADDRESS}`, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form)
+      });
+      if (!res.ok) throw new Error("Request failed");
+      form.reset();
+      statusEl.className = "form-status mono success";
+      statusEl.textContent = "Message sent. I will reply soon.";
+      showToast("Message sent successfully.");
+    } catch {
+      statusEl.className = "form-status mono error";
+      statusEl.textContent = `Could not send automatically. Please email ${EMAIL_ADDRESS}.`;
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Send message";
+    }
+  });
+}
+
+/* Legal Modal (Privacy Policy & Terms of Use) */
+function initLegalModal() {
+  const modal = document.getElementById("legalModal");
+  const titleEl = document.getElementById("legalModalTitle");
+  const bodyEl = document.getElementById("legalModalBody");
+  const closeBtn = document.getElementById("legalModalClose");
+  if (!modal || !titleEl || !bodyEl || !closeBtn) return;
+
+  function openLegal(key) {
+    const entry = LEGAL_CONTENT[key];
+    if (!entry) return;
+    titleEl.textContent = entry.title;
+    bodyEl.innerHTML = entry.html;
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLegal() {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-legal]").forEach((trigger) => {
+    trigger.addEventListener("click", () => openLegal(trigger.getAttribute("data-legal")));
+  });
+
+  closeBtn.addEventListener("click", closeLegal);
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeLegal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeLegal();
+  });
+}
+
+/* Helpers */
+function setText(id, value) {
+  const el = document.getElementById(id);
+  if (el) el.textContent = String(value);
+}
+
+function showToast(msg) {
+  const region = document.getElementById("toastRegion");
+  if (!region) return;
+  const el = document.createElement("div");
+  el.className = "toast";
+  el.textContent = msg;
+  region.appendChild(el);
+  setTimeout(() => el.remove(), 2600);
+}
+
 function escapeHtml(str) {
-  return str
+  return String(str)
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
+}
+
+function escapeAttr(str) {
+  return escapeHtml(str);
 }
