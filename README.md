@@ -9,14 +9,6 @@ Built from scratch with semantic HTML, custom CSS, and vanilla JavaScript. Zero 
 - **Vercel (Primary):** [https://portfolio-virid-eight-96.vercel.app](https://portfolio-virid-eight-96.vercel.app)
 - **GitHub Pages (Backup):** [https://ayush0607-ux.github.io/Portfolio/](https://ayush0607-ux.github.io/Portfolio/)
 
-To run locally, open `index.html` directly in a browser, or run a local static server:
-
-```bash
-python -m http.server 8080
-```
-
-Visit [http://localhost:8080](http://localhost:8080).
-
 ## Profile
 
 - **Name:** Ayush Namballa
@@ -41,5 +33,5 @@ portfolio/
 ├── style.css        # Editorial dark palette, typography, and responsive layout
 ├── script.js        # Collapsible panels, project explorer, DSA index, GitHub sync
 ├── hero-cyber.jpg   # Hero portrait image
-└── README.md        # Project overview and local run instructions
+└── README.md        # Project overview and live links
 ```
