@@ -370,14 +370,17 @@ function initScrollSpy() {
 function initCollapsiblePanels() {
   const toggleProjectsBtn = document.getElementById("toggleProjectsBtn");
   const projectsPanel = document.getElementById("projectsPanel");
+  const projectsSummaryStrip = document.getElementById("projectsSummaryStrip");
   const toggleDsaPanelBtn = document.getElementById("toggleDsaPanelBtn");
   const dsaPanel = document.getElementById("dsaPanel");
+  const dsaSummaryNote = document.getElementById("dsaSummaryNote");
   const jumpToDsaLink = document.getElementById("jumpToDsaLink");
 
   if (toggleProjectsBtn && projectsPanel) {
     toggleProjectsBtn.addEventListener("click", () => {
       const willOpen = projectsPanel.hidden;
       projectsPanel.hidden = !willOpen;
+      if (projectsSummaryStrip) projectsSummaryStrip.hidden = willOpen;
       toggleProjectsBtn.setAttribute("aria-expanded", String(willOpen));
       toggleProjectsBtn.textContent = willOpen ? "Hide projects" : "Show projects";
     });
@@ -387,6 +390,7 @@ function initCollapsiblePanels() {
     toggleDsaPanelBtn.addEventListener("click", () => {
       const willOpen = dsaPanel.hidden;
       dsaPanel.hidden = !willOpen;
+      if (dsaSummaryNote) dsaSummaryNote.hidden = willOpen;
       toggleDsaPanelBtn.setAttribute("aria-expanded", String(willOpen));
       toggleDsaPanelBtn.textContent = willOpen ? "Hide solutions" : `Show ${dsaProblems.length} solutions`;
     });
@@ -396,6 +400,7 @@ function initCollapsiblePanels() {
     jumpToDsaLink.addEventListener("click", () => {
       if (dsaPanel.hidden) {
         dsaPanel.hidden = false;
+        if (dsaSummaryNote) dsaSummaryNote.hidden = true;
         toggleDsaPanelBtn.setAttribute("aria-expanded", "true");
         toggleDsaPanelBtn.textContent = "Hide solutions";
       }
@@ -633,9 +638,11 @@ async function syncFromGithub(btn) {
   const statusEl = document.getElementById("syncStatus");
   const lastPushEl = document.getElementById("dsaLastPush");
   const dsaPanel = document.getElementById("dsaPanel");
+  const dsaSummaryNote = document.getElementById("dsaSummaryNote");
   const toggleDsaPanelBtn = document.getElementById("toggleDsaPanelBtn");
   if (dsaPanel && dsaPanel.hidden) {
     dsaPanel.hidden = false;
+    if (dsaSummaryNote) dsaSummaryNote.hidden = true;
     if (toggleDsaPanelBtn) {
       toggleDsaPanelBtn.setAttribute("aria-expanded", "true");
       toggleDsaPanelBtn.textContent = "Hide solutions";

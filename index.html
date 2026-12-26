@@ -111,11 +111,29 @@
           <div class="section-head-flex">
             <div>
               <h2 class="section-title">Selected Work</h2>
-              <p class="section-sub">3 public repositories: Python Mini-Projects (14), DSA Solutions (110 unique), and Portfolio.</p>
+              <p class="section-sub">Three public GitHub repositories. Expand to inspect files and details.</p>
             </div>
             <button type="button" class="btn btn-primary btn-sm" id="toggleProjectsBtn" aria-expanded="false" aria-controls="projectsPanel">Show projects</button>
           </div>
         </div>
+
+        <ul class="collapsed-strip" id="projectsSummaryStrip" aria-label="Repositories summary">
+          <li>
+            <span class="mono strip-num">01</span>
+            <span class="strip-name">Python Mini-Projects</span>
+            <span class="mono muted strip-meta">14 programs / PyQt5</span>
+          </li>
+          <li>
+            <span class="mono strip-num">02</span>
+            <span class="strip-name">DSA &amp; LeetCode Solutions</span>
+            <span class="mono muted strip-meta">110 unique / 112 files</span>
+          </li>
+          <li>
+            <span class="mono strip-num">03</span>
+            <span class="strip-name">Personal Portfolio</span>
+            <span class="mono muted strip-meta">HTML / CSS / Vanilla JS</span>
+          </li>
+        </ul>
 
         <div class="project-list collapsible-panel" id="projectsPanel" hidden>
           <!-- Row 1: Python Mini-Projects with collapsible real file directory -->
@@ -219,6 +237,10 @@
             </div>
           </div>
         </div>
+
+        <p class="collapsed-note mono muted" id="dsaSummaryNote">
+          Array: 64 / String: 41 / Linked List: 5 / Hashing: 1 / Math: 1
+        </p>
 
         <div class="collapsible-panel" id="dsaPanel" hidden>
         <div class="dsa-controls">
