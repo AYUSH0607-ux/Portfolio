@@ -1,0 +1,10 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Backups & OS files
+*.bak
+.DS_Store
+Thumbs.db
