@@ -15,7 +15,7 @@ Built from scratch with semantic HTML, custom CSS, and vanilla JavaScript. Zero 
 - **Education:** B.Tech CSE, 2nd Year, NIT Puducherry
 - **Focus:** Python, PyQt5, Java (OOP), Data Structures & Algorithms, AI/ML Foundations
 - **GitHub:** [AYUSH0607-ux](https://github.com/AYUSH0607-ux)
-- **Email:** [namballaayus@gmail.com](mailto:namballaayus@gmail.com)
+- **Email:** [namballaayush@gmail.com](mailto:namballaayush@gmail.com)
 
 ## Features
 
@@ -33,5 +33,7 @@ portfolio/
 ├── style.css        # Editorial dark palette, typography, and responsive layout
 ├── script.js        # Collapsible panels, project explorer, DSA index, GitHub sync
 ├── hero-cyber.jpg   # Hero portrait image
+├── favicon.svg      # Branded favicon
+├── 404.html         # Branded error page
 └── README.md        # Project overview and live links
 ```

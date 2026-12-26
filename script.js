@@ -1,16 +1,15 @@
 /* ===================================================================
-   AYUSH NAMBALLA / PORTFOLIO INTERACTIONS
-   Real GitHub data, interactive project browser, live DSA sync
+   AYUSH NAMBALLA / PORTFOLIO INTERACTIONS (SKILL.md)
    =================================================================== */
 
 const GITHUB_USER = "AYUSH0607-ux";
 const DSA_REPO = "AYUSH0607-ux/dsa-leetcode-solutions";
 const PY_REPO = "AYUSH0607-ux/python-mini-projects";
-const EMAIL_ADDRESS = "namballaayus@gmail.com";
+const EMAIL_ADDRESS = "namballaayush@gmail.com";
 
 const PYTHON_PROJECTS = [
   {
-    name: "Live Weather Desktop App",
+    name: "Live weather desktop app",
     file: "weather app.py",
     category: "gui",
     catLabel: "GUI",
@@ -18,12 +17,12 @@ const PYTHON_PROJECTS = [
     desc: "Fetches live city weather conditions and temperature from the OpenWeatherMap REST API with HTTP error handling inside a PyQt5 window."
   },
   {
-    name: "Digital Clock",
+    name: "Digital clock",
     file: "Digital clock.py",
     category: "gui",
     catLabel: "GUI",
     stack: "PyQt5, QTimer, QDate",
-    desc: "Live-updating desktop clock using a 1000ms QTimer with 12-hour formatting and current calendar date."
+    desc: "Desktop clock updating every 1000ms via QTimer with 12 hour formatting and the current calendar date."
   },
   {
     name: "Stopwatch",
@@ -31,10 +30,10 @@ const PYTHON_PROJECTS = [
     category: "gui",
     catLabel: "GUI",
     stack: "PyQt5, QTimer",
-    desc: "Real-time desktop stopwatch with 10ms timer resolution and Start, Stop, and Reset controls."
+    desc: "Desktop stopwatch with 10ms timer resolution and Start, Stop, and Reset controls."
   },
   {
-    name: "QR Code Generator",
+    name: "QR code generator",
     file: "Qr code Generator.py",
     category: "util",
     catLabel: "Utility",
@@ -42,15 +41,15 @@ const PYTHON_PROJECTS = [
     desc: "Encodes text or URLs into scannable PNG QR codes saved directly to local storage."
   },
   {
-    name: "Banking Program",
+    name: "Banking program",
     file: "Banking Program.py",
     category: "util",
     catLabel: "Utility",
-    stack: "Python 3.10+ match-case",
+    stack: "Python 3.10 match case",
     desc: "Console banking simulator supporting deposits, withdrawals, balance checks, and overdraft validation."
   },
   {
-    name: "To Do List",
+    name: "To do list",
     file: "To Do List.py",
     category: "util",
     catLabel: "Utility",
@@ -58,15 +57,15 @@ const PYTHON_PROJECTS = [
     desc: "Interactive CLI task manager to add, inspect, complete, and remove tasks with boundary checks."
   },
   {
-    name: "Shopping Cart",
+    name: "Shopping cart",
     file: "Shopping Cart.py",
     category: "util",
     catLabel: "Utility",
     stack: "Python, Dictionaries",
-    desc: "Calculates multi-item cart totals using dictionary lookups, quantity multipliers, and itemized output."
+    desc: "Calculates item totals using dictionary lookups, quantity multipliers, and itemized output."
   },
   {
-    name: "Password Generator",
+    name: "Password generator",
     file: "Password Generator.py",
     category: "util",
     catLabel: "Utility",
@@ -74,7 +73,7 @@ const PYTHON_PROJECTS = [
     desc: "Generates random passwords combining uppercase, lowercase, digits, and punctuation characters."
   },
   {
-    name: "Slot Machine",
+    name: "Slot machine",
     file: "Slot Machine.py",
     category: "game",
     catLabel: "Game",
@@ -82,7 +81,7 @@ const PYTHON_PROJECTS = [
     desc: "Console slot machine simulation with balance tracking, bet validation, and payout multipliers."
   },
   {
-    name: "Rock Paper Scissors",
+    name: "Rock paper scissors",
     file: "Rock Paper Scissors.py",
     category: "game",
     catLabel: "Game",
@@ -90,28 +89,28 @@ const PYTHON_PROJECTS = [
     desc: "Classic game against randomized computer choices with normalized input handling and replay loop."
   },
   {
-    name: "Quiz App",
+    name: "Quiz app",
     file: "quiz.py",
     category: "game",
     catLabel: "Game",
     stack: "Python, Lists, Scoring",
-    desc: "Interactive multiple-choice quiz with immediate answer checks, score accumulation, and percentage results."
+    desc: "Interactive choice quiz with immediate answer checks, score accumulation, and percentage results."
   },
   {
-    name: "Number Guessing Game",
+    name: "Number guessing game",
     file: "Number Guessing.py",
     category: "game",
     catLabel: "Game",
     stack: "Python, random.randint",
-    desc: "Random number guessing game with input validation, higher/lower feedback, and attempt counting."
+    desc: "Random number guessing game with input validation, directional hints, and attempt counting."
   },
   {
-    name: "Countdown Timer",
+    name: "Countdown timer",
     file: "Timer.py",
     category: "game",
     catLabel: "Game",
     stack: "Python, time.sleep",
-    desc: "Console countdown timer formatting remaining seconds as zero-padded HH:MM:SS timestamps."
+    desc: "Console countdown timer formatting remaining seconds as zero padded HH:MM:SS timestamps."
   },
   {
     name: "Calculator",
@@ -119,7 +118,7 @@ const PYTHON_PROJECTS = [
     category: "game",
     catLabel: "Game",
     stack: "Python, Arithmetic",
-    desc: "Basic arithmetic calculator handling addition, subtraction, multiplication, and division with zero-division checks."
+    desc: "Basic arithmetic calculator handling addition, subtraction, multiplication, and division with zero division checks."
   }
 ];
 
@@ -255,27 +254,27 @@ let showAllDsa = false;
 
 const LEGAL_CONTENT = {
   privacy: {
-    title: "Privacy Policy",
+    title: "Privacy policy",
     html: `
-      <p>Effective date: December 25, 2026.</p>
+      <p>Effective date: December 26, 2026.</p>
       <h3>Information collected</h3>
-      <p>This static portfolio site does not use tracking cookies, analytics scripts, or user accounts. Information you enter into the contact form (name, email, and message) is sent directly to ${EMAIL_ADDRESS} through FormSubmit solely so I can reply to your inquiry.</p>
-      <h3>Third-party requests</h3>
-      <p>Your browser loads web fonts from Google Fonts and, when you click Sync from GitHub, requests public repository metadata from the GitHub REST API (api.github.com).</p>
+      <p>This static portfolio site does not use tracking cookies, analytics scripts, or user accounts. Information entered in the contact form (name, email, and message) is sent directly to ${EMAIL_ADDRESS} through FormSubmit solely to reply to your inquiry.</p>
+      <h3>External requests</h3>
+      <p>Your browser loads web fonts from Google Fonts and, when you select Sync from GitHub, fetches public repository data from api.github.com.</p>
       <h3>Contact</h3>
       <p>For questions about any message you submitted, email <a href="mailto:${EMAIL_ADDRESS}" class="text-link">${EMAIL_ADDRESS}</a>.</p>
     `
   },
   terms: {
-    title: "Terms of Use",
+    title: "Terms of use",
     html: `
-      <p>Effective date: December 25, 2026.</p>
+      <p>Effective date: December 26, 2026.</p>
       <h3>Content and code</h3>
-      <p>All portfolio text, layout, and custom code belong to Ayush Namballa unless otherwise stated. Public project repositories linked from this site are governed by their respective GitHub repository contents.</p>
+      <p>All portfolio text, layout, and custom code belong to Ayush Namballa unless stated otherwise. Public repositories linked from this site follow their respective GitHub contents.</p>
       <h3>Accuracy</h3>
-      <p>Project counts and repository metadata are kept accurate to the public GitHub profile (${GITHUB_USER}) and may be refreshed live from the GitHub API.</p>
+      <p>Repository counts and problem totals reflect the public GitHub account (${GITHUB_USER}) and can be refreshed live from the GitHub API.</p>
       <h3>No warranty</h3>
-      <p>This website is provided as is for informational and portfolio purposes without warranties of any kind.</p>
+      <p>This site is provided as is for informational and portfolio purposes without warranties of any kind.</p>
     `
   }
 };
@@ -284,7 +283,9 @@ document.addEventListener("DOMContentLoaded", () => {
   initCurrentYear();
   initLiveClock();
   initMobileMenu();
-  initScrollSpy();
+  initScrollReveals();
+  initNavObserver();
+  initTaglineReveal();
   initCollapsiblePanels();
   initPythonExplorer();
   renderTopicChart();
@@ -315,8 +316,7 @@ function initLiveClock() {
       }).format(new Date());
       el.textContent = `${formatted} IST`;
     } catch {
-      const d = new Date();
-      el.textContent = d.toTimeString().slice(0, 8);
+      el.textContent = new Date().toTimeString().slice(0, 8);
     }
   }
 
@@ -324,49 +324,128 @@ function initLiveClock() {
   setInterval(tick, 1000);
 }
 
+/* Mobile Navigation Panel (B7) */
 function initMobileMenu() {
-  const btn = document.getElementById("menuToggle");
-  const nav = document.getElementById("siteNav");
-  if (!btn || !nav) return;
+  const toggle = document.getElementById("menuToggle");
+  const panel = document.getElementById("mobileMenu");
+  if (!toggle || !panel) return;
 
-  btn.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    btn.setAttribute("aria-expanded", String(open));
-    btn.textContent = open ? "Close" : "Menu";
+  function setMenu(open) {
+    panel.classList.toggle("open", open);
+    panel.setAttribute("aria-hidden", String(!open));
+    toggle.setAttribute("aria-expanded", String(open));
+    document.body.style.overflow = open ? "hidden" : "";
+  }
+
+  toggle.addEventListener("click", () => {
+    setMenu(!panel.classList.contains("open"));
   });
 
-  nav.querySelectorAll("a").forEach((a) => {
-    a.addEventListener("click", () => {
-      nav.classList.remove("open");
-      btn.setAttribute("aria-expanded", "false");
-      btn.textContent = "Menu";
-    });
+  panel.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenu(false));
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && panel.classList.contains("open")) {
+      setMenu(false);
+    }
   });
 }
 
-function initScrollSpy() {
-  const links = document.querySelectorAll(".site-nav a[href^='#']");
-  const sections = document.querySelectorAll("main section[id]");
-  if (!links.length || !sections.length) return;
+/* Section Scroll Reveals via IntersectionObserver (B7) */
+function initScrollReveals() {
+  const sections = document.querySelectorAll(".reveal");
+  if (!sections.length) return;
 
-  function update() {
-    const y = window.scrollY + 120;
-    let activeId = "";
-    sections.forEach((sec) => {
-      if (y >= sec.offsetTop && y < sec.offsetTop + sec.offsetHeight) {
-        activeId = sec.id;
-      }
-    });
-    links.forEach((link) => {
-      link.classList.toggle("active", link.getAttribute("href") === `#${activeId}`);
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced || !("IntersectionObserver" in window)) {
+    sections.forEach((s) => s.classList.add("visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  sections.forEach((s) => observer.observe(s));
+}
+
+/* Active Nav Highlight via IntersectionObserver (no unthrottled scroll) */
+function initNavObserver() {
+  const links = document.querySelectorAll(".nav-links a[href^='#']");
+  const sections = document.querySelectorAll("main section[id]");
+  if (!links.length || !sections.length || !("IntersectionObserver" in window)) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          links.forEach((link) => {
+            link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+          });
+        }
+      });
+    },
+    { rootMargin: "-40% 0px -50% 0px" }
+  );
+
+  sections.forEach((sec) => observer.observe(sec));
+}
+
+/* Mandatory Word by Word Tagline Reveal (B11, rAF throttled) */
+function initTaglineReveal() {
+  const el = document.getElementById("taglineReveal");
+  if (!el) return;
+
+  const text = el.textContent.trim().replace(/\s+/g, " ");
+  const words = text.split(" ");
+  el.innerHTML = words.map((w) => `<span class="reveal-word">${escapeHtml(w)}</span>`).join(" ");
+  const spans = Array.from(el.querySelectorAll(".reveal-word"));
+
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced) {
+    spans.forEach((s) => s.classList.add("lit"));
+    return;
+  }
+
+  let ticking = false;
+
+  function updateWords() {
+    ticking = false;
+    const rect = el.getBoundingClientRect();
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const start = vh * 0.85;
+    const end = vh * 0.30;
+    const progress = Math.max(0, Math.min(1, (start - rect.top) / (start - end)));
+    const activeCount = Math.round(progress * spans.length);
+
+    spans.forEach((span, idx) => {
+      span.classList.toggle("lit", idx < activeCount);
     });
   }
 
-  window.addEventListener("scroll", update, { passive: true });
-  update();
+  function requestUpdate() {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(updateWords);
+    }
+  }
+
+  window.addEventListener("scroll", requestUpdate, { passive: true });
+  window.addEventListener("resize", requestUpdate, { passive: true });
+  updateWords();
 }
 
-/* Collapsible Project Panels (closed by default, open on button click) */
+/* Collapsible Panels */
 function initCollapsiblePanels() {
   const toggleProjectsBtn = document.getElementById("toggleProjectsBtn");
   const projectsPanel = document.getElementById("projectsPanel");
@@ -423,7 +502,7 @@ function initCollapsiblePanels() {
   });
 }
 
-/* Python Mini-Projects Interactive Explorer */
+/* Python Mini Projects Explorer */
 function initPythonExplorer() {
   const tabs = document.querySelectorAll("[data-pycat]");
   tabs.forEach((tab) => {
@@ -459,8 +538,8 @@ function renderPythonExplorer() {
   listEl.innerHTML = items.map((p) => `
     <li class="file-item">
       <button type="button" data-file="${escapeHtml(p.file)}" class="${p.file === selectedPyFile ? "active" : ""}">
-        <span class="mono">${escapeHtml(p.file)}</span>
-        <span class="file-cat">${escapeHtml(p.catLabel)}</span>
+        <span class="mono body-6">${escapeHtml(p.file)}</span>
+        <span class="caption-5 mono muted">${escapeHtml(p.catLabel)}</span>
       </button>
     </li>
   `).join("");
@@ -478,13 +557,13 @@ function renderPythonExplorer() {
   const blobUrl = `https://github.com/${PY_REPO}/blob/main/${encodeURIComponent(active.file)}`;
   detailEl.innerHTML = `
     <div class="file-detail-head">
-      <span class="file-detail-title">${escapeHtml(active.name)}</span>
-      <span class="mono muted">${escapeHtml(active.file)}</span>
+      <span class="file-detail-title body-4">${escapeHtml(active.name)}</span>
+      <span class="caption-5 mono muted">${escapeHtml(active.file)}</span>
     </div>
-    <p class="file-detail-desc">${escapeHtml(active.desc)}</p>
+    <p class="file-detail-desc body-6">${escapeHtml(active.desc)}</p>
     <div class="file-detail-meta">
-      <span class="mono muted">${escapeHtml(active.stack)}</span>
-      <a href="${blobUrl}" target="_blank" rel="noopener noreferrer" class="text-link">Open on GitHub</a>
+      <span class="caption-5 mono muted">${escapeHtml(active.stack)}</span>
+      <a href="${blobUrl}" target="_blank" rel="noopener noreferrer" class="text-link caption-4">Open on GitHub</a>
     </div>
   `;
 }
@@ -508,15 +587,15 @@ function renderTopicChart() {
     const label = TOPIC_LABELS[topic] || topic;
     return `
       <div class="bar-row">
-        <span class="bar-name">${escapeHtml(label)}</span>
+        <span class="bar-name mono">${escapeHtml(label)}</span>
         <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
-        <span class="bar-count">${count}</span>
+        <span class="bar-count mono">${count}</span>
       </div>
     `;
   }).join("");
 }
 
-/* DSA Searchable Table */
+/* Searchable DSA Index */
 function initDsaIndex() {
   const searchInput = document.getElementById("dsaSearch");
   const topicTabs = document.querySelectorAll("#dsaTopicTabs .seg-tab");
@@ -556,8 +635,7 @@ function getFilteredDsa() {
     const topicMatch = currentDsaTopic === "all" || p.topic === currentDsaTopic;
     if (!topicMatch) return false;
     if (!currentDsaQuery) return true;
-    const haystack = `${p.num} ${p.title} ${p.topic} ${p.path}`.toLowerCase();
-    return haystack.includes(currentDsaQuery);
+    return `${p.num} ${p.title} ${p.topic} ${p.path}`.toLowerCase().includes(currentDsaQuery);
   });
 }
 
@@ -591,7 +669,7 @@ function renderDsaTable() {
   }
 
   if (!visible.length) {
-    tbody.innerHTML = `<tr><td colspan="4" class="empty-cell">No matching solution files found.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="4" class="empty-cell body-6">No matching solution files found. Try another number or topic filter.</td></tr>`;
     return;
   }
 
@@ -601,16 +679,16 @@ function renderDsaTable() {
     const label = TOPIC_LABELS[p.topic] || p.topic;
     return `
       <tr>
-        <td class="col-num">${p.num || "-"}</td>
-        <td>${escapeHtml(p.title)}</td>
-        <td class="col-topic">${escapeHtml(label)}</td>
-        <td class="col-link"><a href="${url}" target="_blank" rel="noopener noreferrer" class="text-link">View</a></td>
+        <td class="col-num mono">${p.num || 0}</td>
+        <td class="body-6">${escapeHtml(p.title)}</td>
+        <td class="col-topic mono">${escapeHtml(label)}</td>
+        <td class="col-link mono"><a href="${url}" target="_blank" rel="noopener noreferrer" class="text-link">View</a></td>
       </tr>
     `;
   }).join("");
 }
 
-function renderDsaSkeleton(rows = 6) {
+function renderDsaSkeleton(rows = 8) {
   const tbody = document.getElementById("dsaTableBody");
   if (!tbody) return;
   let html = "";
@@ -627,7 +705,7 @@ function renderDsaSkeleton(rows = 6) {
   tbody.innerHTML = html;
 }
 
-/* Live GitHub API Sync with Skeleton Loading State */
+/* Live GitHub API Sync */
 function initGithubSyncButton() {
   const btn = document.getElementById("refreshGithubBtn");
   if (!btn) return;
@@ -640,6 +718,7 @@ async function syncFromGithub(btn) {
   const dsaPanel = document.getElementById("dsaPanel");
   const dsaSummaryNote = document.getElementById("dsaSummaryNote");
   const toggleDsaPanelBtn = document.getElementById("toggleDsaPanelBtn");
+
   if (dsaPanel && dsaPanel.hidden) {
     dsaPanel.hidden = false;
     if (dsaSummaryNote) dsaSummaryNote.hidden = true;
@@ -648,6 +727,7 @@ async function syncFromGithub(btn) {
       toggleDsaPanelBtn.textContent = "Hide solutions";
     }
   }
+
   btn.disabled = true;
   btn.textContent = "Syncing...";
   if (statusEl) statusEl.textContent = "Syncing from GitHub";
@@ -661,7 +741,7 @@ async function syncFromGithub(btn) {
     ]);
 
     if (!userRes.ok || !repoRes.ok || !treeRes.ok) {
-      throw new Error("GitHub API rate limit or network error");
+      throw new Error("GitHub API unavailable");
     }
 
     const userData = await userRes.json();
@@ -674,10 +754,10 @@ async function syncFromGithub(btn) {
         const idx = item.path.indexOf("/");
         const topic = item.path.slice(0, idx);
         const fname = item.path.slice(idx + 1);
-        const m = fname.match(/^(\d+)\s*\.\s*(.+)$/);
+        const match = fname.match(/^(\d+)\s*\.\s*(.+)$/);
         return {
-          num: m ? parseInt(m[1], 10) : 0,
-          title: m ? m[2].trim() : fname,
+          num: match ? parseInt(match[1], 10) : 0,
+          title: match ? match[2].trim() : fname,
           topic,
           path: item.path
         };
@@ -687,18 +767,17 @@ async function syncFromGithub(btn) {
     if (parsed.length) {
       dsaProblems = parsed;
       const uniqueCount = new Set(parsed.map((p) => p.num).filter((n) => n > 0)).size;
-      setText("metricUnique", uniqueCount);
-      setText("metricFiles", parsed.length);
+      setText("heroUnique", uniqueCount);
     }
 
     if (typeof userData.public_repos === "number") {
-      setText("metricRepos", userData.public_repos);
+      setText("heroRepos", userData.public_repos);
     }
 
     if (repoData.pushed_at && lastPushEl) {
       const dt = new Date(repoData.pushed_at);
       lastPushEl.textContent = dt.toLocaleDateString("en-US", {
-        month: "short",
+        month: "long",
         day: "numeric",
         year: "numeric"
       });
@@ -707,18 +786,18 @@ async function syncFromGithub(btn) {
     renderTopicChart();
     renderDsaTable();
     if (statusEl) statusEl.textContent = "Live from GitHub API";
-    showToast("Synced latest data from GitHub.");
-  } catch (err) {
+    showToast("Repository data updated from GitHub.");
+  } catch {
     renderDsaTable();
-    if (statusEl) statusEl.textContent = "Using saved snapshot";
-    showToast("Could not reach GitHub API. Showing saved snapshot.");
+    if (statusEl) statusEl.textContent = "Saved snapshot";
+    showToast("Sync failed. Showing the saved GitHub snapshot.");
   } finally {
     btn.disabled = false;
     btn.textContent = "Sync from GitHub";
   }
 }
 
-/* Clipboard Copy */
+/* Copy Email */
 function initCopyEmail() {
   const btn = document.getElementById("copyEmailBtn");
   const emailEl = document.getElementById("emailDisplay");
@@ -729,27 +808,67 @@ function initCopyEmail() {
     try {
       await navigator.clipboard.writeText(email);
       btn.textContent = "Copied";
-      showToast("Email copied to clipboard.");
+      showToast(`Copied ${email} to clipboard.`);
       setTimeout(() => { btn.textContent = "Copy"; }, 1800);
     } catch {
-      showToast(`Email: ${email}`);
+      showToast(`Email address: ${email}`);
     }
   });
 }
 
-/* Contact Form */
+/* Contact Form with Client Side Validation (B9 & B10) */
 function initContactForm() {
   const form = document.getElementById("contactForm");
   const statusEl = document.getElementById("formStatusMsg");
   const submitBtn = document.getElementById("submitBtn");
+  const nameInput = document.getElementById("senderName");
+  const emailInput = document.getElementById("senderEmail");
+  const msgInput = document.getElementById("messageBody");
+  const nameError = document.getElementById("nameError");
+  const emailError = document.getElementById("emailError");
+  const messageError = document.getElementById("messageError");
+
   if (!form || !statusEl || !submitBtn) return;
+
+  function clearErrors() {
+    if (nameError) nameError.textContent = "";
+    if (emailError) emailError.textContent = "";
+    if (messageError) messageError.textContent = "";
+  }
+
+  function validate() {
+    clearErrors();
+    let valid = true;
+
+    if (!nameInput || !nameInput.value.trim()) {
+      if (nameError) nameError.textContent = "Enter your name.";
+      valid = false;
+    }
+
+    const emailVal = emailInput ? emailInput.value.trim() : "";
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailVal || !emailRegex.test(emailVal)) {
+      if (emailError) emailError.textContent = "Enter a valid email address.";
+      valid = false;
+    }
+
+    if (!msgInput || msgInput.value.trim().length < 10) {
+      if (messageError) messageError.textContent = "Write at least 10 characters so I have context.";
+      valid = false;
+    }
+
+    return valid;
+  }
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
+    statusEl.className = "caption-2 form-status";
+    statusEl.textContent = "";
+
+    if (!validate()) return;
+
     submitBtn.disabled = true;
     submitBtn.textContent = "Sending...";
-    statusEl.className = "form-status mono";
-    statusEl.textContent = "";
 
     try {
       const res = await fetch(`https://formsubmit.co/ajax/${EMAIL_ADDRESS}`, {
@@ -759,12 +878,12 @@ function initContactForm() {
       });
       if (!res.ok) throw new Error("Request failed");
       form.reset();
-      statusEl.className = "form-status mono success";
-      statusEl.textContent = "Message sent. I will reply soon.";
-      showToast("Message sent successfully.");
+      statusEl.className = "caption-2 form-status success";
+      statusEl.textContent = `Message sent to ${EMAIL_ADDRESS}. I reply within 24 hours.`;
+      showToast("Message sent.");
     } catch {
-      statusEl.className = "form-status mono error";
-      statusEl.textContent = `Could not send automatically. Please email ${EMAIL_ADDRESS}.`;
+      statusEl.className = "caption-2 form-status error";
+      statusEl.textContent = `Send failed. Please email ${EMAIL_ADDRESS} directly.`;
     } finally {
       submitBtn.disabled = false;
       submitBtn.textContent = "Send message";
@@ -772,7 +891,7 @@ function initContactForm() {
   });
 }
 
-/* Legal Modal (Privacy Policy & Terms of Use) */
+/* Legal Modal */
 function initLegalModal() {
   const modal = document.getElementById("legalModal");
   const titleEl = document.getElementById("legalModalTitle");
@@ -809,7 +928,6 @@ function initLegalModal() {
   });
 }
 
-/* Helpers */
 function setText(id, value) {
   const el = document.getElementById(id);
   if (el) el.textContent = String(value);
@@ -819,7 +937,7 @@ function showToast(msg) {
   const region = document.getElementById("toastRegion");
   if (!region) return;
   const el = document.createElement("div");
-  el.className = "toast";
+  el.className = "toast caption-2";
   el.textContent = msg;
   region.appendChild(el);
   setTimeout(() => el.remove(), 2600);
@@ -833,4 +951,3 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
 }
-
