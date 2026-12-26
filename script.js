@@ -285,7 +285,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   initScrollReveals();
   initNavObserver();
-  initTaglineReveal();
   initCollapsiblePanels();
   initPythonExplorer();
   renderTopicChart();
@@ -399,50 +398,6 @@ function initNavObserver() {
   );
 
   sections.forEach((sec) => observer.observe(sec));
-}
-
-/* Mandatory Word by Word Tagline Reveal (B11, rAF throttled) */
-function initTaglineReveal() {
-  const el = document.getElementById("taglineReveal");
-  if (!el) return;
-
-  const text = el.textContent.trim().replace(/\s+/g, " ");
-  const words = text.split(" ");
-  el.innerHTML = words.map((w) => `<span class="reveal-word">${escapeHtml(w)}</span>`).join(" ");
-  const spans = Array.from(el.querySelectorAll(".reveal-word"));
-
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduced) {
-    spans.forEach((s) => s.classList.add("lit"));
-    return;
-  }
-
-  let ticking = false;
-
-  function updateWords() {
-    ticking = false;
-    const rect = el.getBoundingClientRect();
-    const vh = window.innerHeight || document.documentElement.clientHeight;
-    const start = vh * 0.85;
-    const end = vh * 0.30;
-    const progress = Math.max(0, Math.min(1, (start - rect.top) / (start - end)));
-    const activeCount = Math.round(progress * spans.length);
-
-    spans.forEach((span, idx) => {
-      span.classList.toggle("lit", idx < activeCount);
-    });
-  }
-
-  function requestUpdate() {
-    if (!ticking) {
-      ticking = true;
-      requestAnimationFrame(updateWords);
-    }
-  }
-
-  window.addEventListener("scroll", requestUpdate, { passive: true });
-  window.addEventListener("resize", requestUpdate, { passive: true });
-  updateWords();
 }
 
 /* Collapsible Panels */

@@ -622,26 +622,6 @@ textarea:focus-visible {
   font-weight: 600;
 }
 
-/* Mandatory Tagline Reveal Section (B11) */
-.tagline-section {
-  padding: var(--sp-900) var(--sp-0);
-}
-
-.tagline-reveal {
-  max-width: 680px;
-  color: var(--text);
-}
-
-.reveal-word {
-  color: var(--text);
-  opacity: 0.28;
-  transition: opacity var(--dur-layout) var(--ease-base);
-}
-
-.reveal-word.lit {
-  opacity: 1;
-}
-
 /* How I Work */
 .steps-grid {
   list-style: none;
@@ -1005,44 +985,6 @@ textarea:focus-visible {
 .skeleton-med { width: 80px; }
 .skeleton-long { width: 65%; }
 
-/* FAQ */
-.faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-100);
-  max-width: 760px;
-}
-
-.faq-item {
-  padding: var(--sp-200) var(--sp-300);
-}
-
-.faq-question {
-  color: var(--text);
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-200);
-}
-
-.faq-question::after {
-  content: "+";
-  font-family: var(--font-mono);
-  color: var(--text-muted);
-  transition: transform var(--dur-hover) var(--ease-base);
-}
-
-.faq-item[open] .faq-question::after {
-  transform: rotate(45deg);
-}
-
-.faq-answer {
-  color: var(--text-secondary);
-  margin-top: var(--sp-100);
-  max-width: 680px;
-}
-
 /* Contact */
 .contact-grid {
   display: grid;
@@ -1314,8 +1256,7 @@ textarea:focus-visible {
     padding: var(--sp-800) var(--sp-0) var(--sp-600);
   }
 
-  .section,
-  .tagline-section {
+  .section {
     padding: var(--sp-600) var(--sp-0);
   }
 
@@ -1339,8 +1280,7 @@ textarea:focus-visible {
     scroll-behavior: auto;
   }
 
-  .reveal,
-  .reveal-word {
+  .reveal {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
